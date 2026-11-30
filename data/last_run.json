@@ -1,13 +1,21 @@
 {
-  "date": "2026-11-29",
-  "collected": 51,
-  "deduped": 51,
+  "date": "2026-11-30",
+  "collected": 61,
+  "deduped": 61,
   "tagged": 0,
   "report": {
     "sources": [
       {
+        "name": "艾邦机器人",
+        "count": 8
+      },
+      {
         "name": "IEEE Spectrum Robotics",
         "count": 26
+      },
+      {
+        "name": "InfoQ 机器人",
+        "count": 1
       },
       {
         "name": "量子位",
@@ -16,6 +24,10 @@
       {
         "name": "极客公园",
         "count": 24
+      },
+      {
+        "name": "TechCrunch AI",
+        "count": 1
       }
     ],
     "errors": []
