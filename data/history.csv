@@ -7283,3 +7283,95 @@
 <p>根据 Chatterfly 官方网站的介绍，该产品主打「不必想好，开口就好」。相较于传统语音输入法，Chatterfly 不仅关注语音识别的准确性，还试图解决用户从口语表达到正式文本输出的问题，并根据不同场景和意图生成相应内容。</p>
 <p>这意味着，用户不必事先组织好完整的语言，而",rss
 "Sun, 29 Nov 2026 15:36:00 +0000",TechCrunch AI,"Rocket, an Indian rival to Lovable and Replit, is shutting down",https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/,,,"Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",rss
+"Tue, 01 Dec 2026 00:40:23 +0000",量子位,赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…,https://www.qbitai.com/2026/12/514038.html,,,不必从头训模型,rss
+"Mon, 30 Nov 2026 08:52:41 +0000",量子位,70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时,https://www.qbitai.com/2026/11/513919.html,,,,rss
+"Tue, 01 Dec 2026 13:58:59 +0800",极客公园,Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速,http://www.geekpark.net/news/374731,,,"<div>
+<div class=""ace-line ace-line old-record-id-doxcnfcj2LaFcMfj2t1lA0tp06f""><strong>作者｜宇航猿</strong></div>
+<div class=""ace-line ace-line old-record-id-doxcnBz2jIVTI4O47p7M0HwPhJe""><strong>编辑｜靖宇</strong></div>
+</div>
+<p>不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，没有落在某个前沿技术术语上，直接给了一个最基础的单词：</p>
+<p>「human」（人类）。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/bb/da/bbdacb6e0dfd732226f37ea8a5427123.png"" /></p>
+<p>剑桥词典选出的年度词汇&mdash;&mdash;人类｜图片来源：Cambridge Dictionary</p>
+<p>词典编辑部给出的理由很扎实。随着人工智能深度渗透日常，人们在过去一年里开始高频使用「human-made」「human-generated」这类复合词。同时进入年度词汇短名单的，还有代表智能体的「agent」，和代表非数字模拟世界的「analogue」。</p>
+<p><strong>当机器的产出在越来越多维度上逼近甚至超过常人，全社会都在做同一件事，反复确认人与机器的边界究竟在哪里</strong>。</p>
+<p>把日历翻回 2022 年 11 月 30 日。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/23/16/2316da55817ea7b17bfab927cdcee131.png"" /></p>
+<p>4 年之前 Sam Altman 曝光了 ChatGPT| 图片来源：X</p>
+<p>那天 OpenAI 只是低调上线了一个基于 GPT-3.5 的研究预览版网页，没人敢在当时断言，那个只有一个输入框的简陋界面，会成为人类技术史上最剧烈一次加速的起点。</p>
+<p>到 2026 年 12 月 1 日，整整四年过去，我们终于站在了一个足够看清全局的时间节点上。</p>
+<p>这四年的技术演进，没有遵循过往平缓的商业周期，直接走出了一条近乎垂直的陡峭曲线。<strong>如果把工业革命以来的历次技术浪潮放在同一张坐标图上，过去四年 由 AI 带来 的斜率没有任何先例可循</strong>。</p>
+<h1 style=""text-align: center;""><strong><em>01</em></strong></h1>
+<p style=""text-align: center;""><strong>垂直向上的渗透曲线</strong></p>
+<p>衡量一场技术革命的强度，最诚实的指标，永远是普及速度。</p>
+<p>ChatGPT 上线 5 天突破 100 万用户，2 个月突破 1 亿用户，这组早期数据当年已经足够惊人，但它其实只是随后庞大增长的序幕。看一眼 OpenAI 官方历次披露的周活跃用户轨迹，就能感受到这种令人震惊的扩张节奏。</p>
+<p>2023 年 11 月，ChatGPT 的周活刚满 1 亿；到了 2024 年 8 月翻倍破 2 亿，同年年底冲上 3 亿；进入 2025 年，这个数字在 2 月达到 4 亿，10 月直接飙升至 8 亿。</p>
+<p>根据 2026 年 9 月底 OpenAI DevDay 及 10 月的官方最新披露，ChatGPT 的周活跃用户已经达到 12 亿。<strong>不到三年时间翻了 12 倍，相当于平均每个月净增约 3100 万周活用户</strong>。</p>
+<p>AI 商业化落地的厚度同样惊人。目前 ChatGPT 的付费订阅用户已经突破 5000 万，服务超过 250 万家企业，面向职场协作与编程的 ChatGPT Work 与 Codex 周活也超过了 3500 万。</p>
+<p>更关键的变化在于，如今的市场格局，早已跳出了单一产品的独角戏。Google Gemini、Anthropic Claude 及其编程工具 Claude Code、DeepSeek、豆包等产品百花齐放，共同把生成式 AI 推向了全球数十亿人的日常。</p>
+<p>斯坦福大学在《AI",rss
+"Tue, 01 Dec 2026 08:20:38 +0800",极客公园,与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道,http://www.geekpark.net/news/374705,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/6c/7d/6c7d4b1e7a71e76bcfcf2eb1b8d134ce.png"" /></p>
+<h2>黄仁勋预计缺席 GTC 大会，与国会听证撞期</h2>
+<p>11 月 30 日，据外媒报道，英伟达首席执行官黄仁勋正面临重返岗位后的首个重大考验，其国会听证会日程与该公司在华盛顿举行的年度 GTC 开发者大会发生罕见的「撞期」。</p>
+<article>
+<p>最新的日程冲突显示，在 12 月 1 日原定发表 GTC 主题演讲的同一天，黄仁勋必须接受美国众议院三个委员会的闭门质询，随后在 12 月 3 日作为唯一证人出席参议院银行委员会的公开听证会。</p>
+<p>受此影响，其主题演讲已被重新分配给公司副总裁 Ian Buck，英伟达方面拒绝透露黄仁勋是否会亲自出席这场首次在美国首都举办的旗舰活动。（来源：格隆汇）</p>
+</article>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/03/92/0392134150523ace1fd30b130f711982.png"" /></p>
+<h2>苹果宣布与多家新闻机构合作，在 Siri AI 回答中拓展新闻内容调取能力</h2>
+<p>11 月 30 日，苹果宣布和一大批新闻出版商达成商业合作，将新闻内容接入 Siri AI 的回答结果中。这项合作拓展了 Siri AI 的能力，可向用户提供来自互联网的准确、实时资讯，同时延续苹果长期对新闻行业的支持。依托该合作，全球多家指定媒体的往期报道与实时新闻，将被整合进 Siri AI 的通识类问答回复里。</p>
+<p>首批参与合作的媒体包括美联社、《大西洋月刊》、澳大利亚广播公司、Axios、英国广播公司（BBC）、《朝鲜日报》、CNN、康泰纳仕集团、《环球邮报》、《卫报》、赫斯特集团、《洛杉矶时报》、Newsmax、People 杂志、Postmedia、新西兰国家广播电台、《体育画报》、《每日电讯报》、《多伦多星报》、《华盛顿邮报》、《今日美国》集团（含《今日美国》以及《亚利桑那共和报》《底特律新闻》《印第安纳波利斯星报》《田纳西人报》等地方报刊）等，后续还会有更多出版商加入。</p>
+<p>借助这些合作，Siri AI 可以引用丰富的实时新闻信源，输出时效性、准确度更高的回答。（来源：格隆汇）</p>
+<p>&nbsp;</p>
+<h2>Anthropic CEO：自研下一代大模型主动推迟预训练六周</h2>
+<p>11 月 30 日，Anthropic CEO 达里奥&middot;阿莫代在新文章中披露，公司已将下一代前沿模型的预训练从原定的 11 月推迟至明年 1 月，延期至少六周，以加强模型权重保护和对齐能力。他称，这一决定由公司主动作出，并非已发生安全事故；如果到 1 月仍未达到内部安全标准，训练还会继续延后。较小规模的内部研发目前仍在进行。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/a4/0c/a40cf01668b2efc67cd1dce79c7e90af.png"" /></p>
+<p>阿莫代同时提出五项前沿 AI 立法原则，包括训练前风险评估、强制测试与审计、允许独立评估人员深入企业内部，以及限制 AI 用于加速研发下一代模型。他建议，法律可为能力显著提升的前沿模型设置初期约 60 至 90 天的等待期。</p>
+<p>Anthropic 目前先试行较短的规则：新训练出的前沿模型在最初 14 天内，不用于提升后续模型能力的研究。公司还称，已将部分核心研发人员转向安全工作，建设限制访问的计算集群，并修复了超过 1.8 万项内部安全问题。这些措施仍处于试行和完善阶段。（来源：ITBears）</p>
+<p>&nbsp;</p>
+<h2>英伟达扩大出口管制合规计划，增设首席合规官</h2>
+<p>11 月 30 日，英伟达宣布扩大国家安全及出口管制合规计划，加强对旗下技术在全球销售、部署和使用情况的监管。公司将要求美国以外的新型云服务商使用 Fleet Intelligence 工具，核验所持设备的身份和位置，并继续在客户现场开展出货后核查。英伟达还表示，正在全球范围内落实美国商务部新的远程访问规则。</p>
+<p><img src=""https://img",rss
+"Mon, 30 Nov 2026 16:35:00 +0800",极客公园,一家百年美妆公司的科技长期主义,http://www.geekpark.net/news/374687,,,"<p>走进 2026 年进博会消费品展区，欧莱雅的展台很难被忽略。展台中央，引人注目的大型艺术装置作品「龙凤美神」，引导参观者开启对「美之奥德赛」的探索。展台前，不少人排着队，等待亲身体验最新的美妆科技：把面部取样贴片贴在脸上，放进形似「电饭煲」的仪器，几分钟就能拿到个性化皮肤报告；再往前走，K-SCAN AI 智能精测仪用三种光源分析头皮，快速输出评级与风险分析。</p>
+<div>
+<div class=""image-uploaded gallery old-record-id-EyuKdm6mwoaJZUxXZEJcbuo5nph""><img src=""https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=MjNiZjRhMDY5NWUwYTJjZTgyM2FlMDUzYjRjMTRjYmFfQnRtZGx6WG55RHRRd2NxQzQ0a3ZlU1dXeUl1QUFQR0hfVG9rZW46WktvVmJCanZFb3c0TXp4MzNrUGNxcm9IbnlkXzE3OTYwMjczNDA6MTc5NjAzMDk0MF9WNA&amp;add_watermark=true&amp;scene_type=CCM"" /></div>
+</div>
+<p>巴黎卡诗 K-SPA「院线级」护理（K-SCAN+K-STATION）</p>
+<p>从不断推陈出新的美妆产品，到大胆前瞻的美妆科技探索，创新始终是欧莱雅鲜明的标签。而走进展台，人们看到的是这份创新背后更深厚的科技积淀，以及欧莱雅对美妆未来的持续探索。除了展台上这些新奇的体验，更值得关注的变化藏在看不见的地方：AI 开始参与分子设计和配方预测，科学家能够按照具体需求个体化构建不同肤质的模型，而新一轮生命科学研究，则让「皮肤寿命」的研究和延长，有了更多可能性。</p>
+<p>欧莱雅对科技的投入并非从这轮 AI 热潮才开始。早在 2010 年，欧莱雅集团就启动数字化转型，2018 年进一步明确了美妆科技的发展方向。今天的问题已经不只是如何在产品里加入新技术，而是如何把长期积累的科学知识、数据与外部创新，变成持续推出新产品、给消费者带来「美」的能力。</p>
+<p>进博会期间，我们与欧莱雅集团全球研发、创新和科技事务副首席执行官 Barbara Lavernos 聊了聊。从 AI 带来的全新可能，到数十载如一日的底层科研，再到中国本土技术走向全球市场，她给出的不仅是一份份切实的答卷，更是欧莱雅关于「科学、科技与美」的深度思考与未来图景。</p>
+<div>
+<div class=""image-uploaded gallery old-record-id-RIRtdAdJSo4GxaxTa1mcWzyJnFg""><img src=""https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=Yjk2MTc1ZmY2OWE1MjU1ZDQwNWEwOTM5MzgzYzZiMzVfT1duT1pMenluUlN0R1RuZmFPZ0VmemQ3eHJJUkhJdFFfVG9rZW46WVhzemI1bEV5bzV3eDV4NVVncGNXQjF0bk1lXzE3OTYwMjczNTM6MTc5NjAzMDk1M19WNA&amp;add_watermark=true&amp;scene_type=CCM"" /></div>
+</div>
+<p>欧莱雅集团全球研发、创新和科技事务副首席执行官 Barbara LAVERNOS</p>
+<h1><strong>当长期积累遇上 AI，研发方式正在改变</strong></h1>
+<p>提起 AI 在美妆行业营销端的应用，虚拟试妆、智能导购等消费者熟悉的场景已不陌生。而在消费者看不见的研发环节，AI 同样正在发挥重要作用，推动美妆创新向更高效、更精准的方向发展。</p>
+<p>「AI 正在重塑我们的研发方式。」Barbara 告诉极客公园，AI 的应用离不开大量数据，而这恰恰是欧莱雅集团长期积累的最大优势之一。</p>
+<p>作为一家百年美妆企业，欧莱雅已经积累了覆盖原料、配方、功效评估、消费者护理习惯乃至销售等多个环节的数据。这些积累，如今正成为欧莱雅利用 AI 开展分子模拟、预测配方表现等研究的重要基础。</p>
+<p>例如，在新配方研发过程中，科学家可以利用计算机模拟和预测，研究分子在原子层面的表现，以及多个分子组合在同一个配方中的相互作用。对于防晒产品，这意味着可以在进入实验室正式测试前，提前模拟、比较数千种不同组合的潜在表现，从中挑选值得进一步验证的配方方向。</p>
+<",rss
+"Mon, 30 Nov 2026 15:28:06 +0800",极客公园,"三十而立前夜, 广汽在广州车展交了一份怎样的答卷?",http://www.geekpark.net/news/374676,,,"<p>主场作战的广汽, 这次没有只拿一款爆款车说事。它端出了六个品牌、73 辆展车, 还有一套叫「双 V 模型」的产品开发方法论。</p>
+<p>11 月 27 日, 第二十四届广州国际汽车展览会开幕。广汽集团携传祺、昊铂、埃安、启境、广汽本田、广汽丰田六大品牌, 集结在广交会展馆 A 区 2.2 号馆, 办了一场主题为「双轮驱动, 品质同行」的新闻发布会。</p>
+<p>发布会上, 新车和新 LOGO 不少。但把这些信息串起来看, 广汽想讲的其实是一件事:行业进入攻坚期, 靠单点爆款撑不住, 得有一套能反复兑现的体系。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/c5/e6/c5e6e790dacf7fabad78d25802255567.jpg"" /></p>
+<p>&nbsp;</p>
+<h2>一、「双 V 模型」:让市场和技术互相咬合</h2>
+<p>广汽集团总经理閤先庆介绍了「市场+技术」双轮驱动的「双 V 模型」。思路是用市场需求定义产品, 用硬核技术支撑产品, 再用前瞻技术去开辟新的市场品类。</p>
+<p>广汽称, 产品开发正在从「工程师思维」转向「用户思维」。几个例子可以看出这种转向的落点:</p>
+<p>埃安 i60 与传祺越 7 包揽了中国智驾大赛南昌站冠亚军。启境 GX7 靠「二十秒成床」, 把大床房搬进了座舱。埃安 Ray7 则把大 5 米轿车的百公里电耗带进了「9 字头」。</p>
+<p>这些都是很具体的场景和数字, 而不是抽象的「技术领先」。</p>
+<p>销量数据是这套打法的第一份答卷。今年 1&mdash;10 月, 广汽自主品牌销量同比增长 25.8%, 连续 10 个月正增长。新能源累计交付突破 50 万辆, 同比增长 58.94%。昊铂埃安 BU 同比增长 55.96%, 传祺 BU 的新能源车型同比增长 70%。新品牌启境的两款新车已按期上市, 在全国 90 多个城市布局了超 300 家网点。</p>
+<p>海外的增速更猛。1&mdash;10 月累计出口 22.31 万辆, 同比增长 122%。广汽已进入全球 121 个国家和地区, 建成 8 座海外 KD 工厂, 海外销售服务网络近 900 家。在今年的巴黎车展上, 广汽还推出了全球服务品牌「GAC CARE+」。</p>
+<p>技术储备方面, 广汽累计研发投入超 670 亿元, 布局了 8 大技术体系:星源动力、星河智舱、星灵架构、星灵智行 (GSD)、星舰车身、智能底盘、弹匣电池和夸克电驱。在 2026 年中国汽车工程学会年会上, 广汽有 8 个项目获奖, 其中全国产化芯片设计应用、夸克电驱 2.0 非晶电驱等 4 个项目拿了一等奖。</p>
+<h2>二、品质:一套「笨功夫」</h2>
+<p>发布会上有一句话说得很直白:技术创新让广汽跑得更快, 产品品质让广汽走得更稳。</p>
+<p>这句话背后, 是一串偏「笨功夫」的投入。研发端坚持正向开发, 把安全风险评估前置, 建立了覆盖九大维度的安全底线准则, 原则是任何创新设计先过安全关, 再谈上车。验证端搭建了从部件、系统到整车级的全链条实验室集群, 品质验证累计投入超 240 亿元, 覆盖整车 12 个大项、1500 余项验证子项。</p>
+<p>新车开发严守「两冬一夏」的验证底线, 并按「五高一山一尘」的标准打磨。制造端依托广汽生产方式 (GPS) 和「全球首个新能源汽车灯塔工厂」的数字化体系, 做到关键紧固点数据终身可追溯。</p>
+<p>这些数字本身不新鲜, 头部车企基本都在讲品质。但它们能被放到发布会的核心位置, 说明行业的竞争重心确实在变:当配置参数越来越接近, 谁能在交付之后少出问题, 谁就更有话语权。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/9c/c1/9cc1f481f540a07fac6d24d5de3d3a43.jpg"" /></p>
+<h2>三、服务焕新:四个品牌, 四套打法</h2>
+<p>本届车展上, 广汽自主品牌集中做了一轮服务和品牌升级, 几个品牌的思路各不相同。</p>
+<p>传祺发布了「价值金三角」战略, 向「用户驱动型品牌」转型。它以用户为中心、数字化为底座、新零售为纽带、价值跃升为目标, 希望构建客、店、厂三方共赢的模式。传祺还发布了全新品牌 LOGO 和「九大服务权益」, 并宣布将推出全球首款搭载 5.4 度大电池的智混新品类 HEV+ 车型。</p>
+<p>",rss
+"Tue, 01 Dec 2026 08:00:00 +0000",TechCrunch AI,AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst,https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/,,,"Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",rss
+"Mon, 30 Nov 2026 14:11:43 +0000",TechCrunch AI,Next-gen CPU startup Nuvacore hits $2.2B valuation,https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/,,,The eight-month-old startup raised a $200 million Series A led by Coatue.,rss
