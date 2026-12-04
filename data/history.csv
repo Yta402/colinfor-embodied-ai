@@ -7527,3 +7527,27 @@
 <p>12 月 2 日，在阿里云「码上 2027」大会上，阿里云智能集团资深副总裁刘伟光表示，AI 编程已进入实际研发流程，但要转化为企业生产力，还需要模型、工程化、智能体基础设施与企业转型共同配合。阿里云将围绕这些环节，推动 AI 编程从单点工具应用拓展至企业研发体系。</p>
 <p>据介绍，通义千问 4-Max 与编程平台 Qoder 已开展联合优化，支持复杂软件工程中的跨文件协作和长时间任务执行。Agen",rss
 "Thu, 03 Dec 2026 15:48:02 +0000",TechCrunch AI,Warren tears into Nvidia’s Huang over China chip sales and Trump ties,https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/,,,"Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",rss
+"Fri, 04 Dec 2026 06:13:12 +0000",艾邦机器人,162 高密度传感点・100Hz高精度感知｜DS-SFG160大深智能触觉手套,https://www.aibangbots.com/a/15054,,,在具身智能、远程机器人操控、人机交互的研发场景里，普通动捕手套只能记录手部关节姿态，缺少真实的接触力反馈。想要 [&#8230;],rss
+"Fri, 04 Dec 2026 06:17:48 +0000",量子位,开源中国D轮融资完成 穿越周期筑牢开发者底座,https://www.qbitai.com/2026/12/514932.html,,,近日，国内头部科技创新基础设施服务商开源中国完成D轮融资,rss
+"Fri, 04 Dec 2026 03:23:36 +0000",量子位,登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora,https://www.qbitai.com/2026/12/514914.html,,,许华哲创业最新交卷,rss
+"Fri, 04 Dec 2026 01:39:44 +0000",量子位,认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布,https://www.qbitai.com/2026/12/514888.html,,,让认知与“感知行动”高效协作,rss
+"Fri, 04 Dec 2026 08:48:00 +0800",极客公园,MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道,http://www.geekpark.net/news/374873,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/07/00/0700be0336165dd23ed6965ea67c0022.png"" /></p>
+<h1><strong>MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片</strong></h1>
+<p>12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持百万 Token 上下文，是其迄今训练过的最智能模型。</p>
+<p>据介绍，M4 现已经过大规模强化学习，M4 在长程编码任务上的表现得到提升，同时在专业知识、芯片设计、金融商业、3D 建模与视频制作以及电脑操作等任务上展现出国内模型与开源模型的前沿水平。</p>
+<p>据官方介绍，M4 能够在大型代码库中连续数小时稳定推进复杂的工程任务。基于其编码能力底座，M4 展现了被称为「Coding to Everything」的拓展能力。</p>
+<p>这意味代码不再局限于编写传统软件逻辑，还可用于直接构建视觉、交互与三维作品，例如将设计稿高保真还原为交互网页，或用代码直接生成动态影像。</p>
+<p>M4 能够从零开始构建兼顾场景、画面与复杂玩法的 3D 游戏，也可依据图纸生成可编辑、可拆装的三维模型。在性能与功能层面，MiniMax Code 对 M4 进行了原生适配与深度调优，提升了 Token 效率。同时，平台集成了海量插件、轻应用及电脑控制等生态能力。（来源：IT 之家）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/07/05/0705840f8666ae129b50ef9ae13c58b9.png"" /></p>
+<h1>DeepSeek 发布开源 AI 风险管控文件：设三道「防线」，或为未来更强模型设开源门槛</h1>
+<p>12 月 3 日消息，DeepSeek 官网透明度中心显示，DeepSeek 在本月发布了一份名为《<strong>DeepSeek AI 系统性风险管理政策摘要</strong>》文件。</p>
+<p>政策聚焦于 DeepSeek 所研发模型因其高影响力双重用途能力而可能产生的系统性风险，同时还制定了三级风险管理标准及相应的模型发布策略。</p>
+<ul>
+<li>L1 级：在同类基准比较下，模型能力低于当前最强的开源权重模型，允许上线提供服务并公开模型权重。</li>
+<li>L2 级：模型能力达到或超过最强的开源权重模型，但尚未达到全球前沿水平，发布前必须进行红线分析、实施严格的风险缓解措施，并获得明确批准，开源权重发布还须完成无护栏评测，并考虑分阶段发布。</li>
+<li>L3 级：模型能力达到或超过全球前沿水平，必须进行红线分析。除非能够证明剩余风险与安全红线之间存在充分的安全裕度，并完成内部记录，否则不得公开模型权重。（来源：IT 之家）</li>
+</ul>
+<h1>OpenAI、苹果、微软、Anthropic 等美国八巨头联合呼吁，尽快迁往 NIST 后量子密码标准</h1>
+<p>12 月 2 日，NSA 发布了一份紧急公告，要求美国国家安全系统立即加快密码迁移。当天深夜，OpenAI、Anthropic、谷歌、微软、苹果、亚马逊、Cloudflare 和甲骨文 8 家美国科技巨头，罕见地发表联合声明：支持美国政府的最新指导意见，敦促各机构尽快启用后量子密码。</p>
+<p>2024 年 8 月，NIST 发布了首批后量子密码标准，其中分别用于建立密钥和数字签名的两项标准都基于格密码学。今年 10 月底，NIST 又发布了一份迁移指南，计划从 2030 年起逐步淘汰易受量子攻击的公钥密码算法，到 2035 年完成相关密码标准的过渡。密码学家总算找到了合适的替代方案。</p>
+<p>11 月 30 日，Anthropic 又公开了由一款内部 Claude 模型参与完成的 4 篇数学论文。其中一篇提出了一种新的量子算法，理论上能更高效地求解某些具有特殊数学结构的格问题。偏偏 NIST 好不容易选定的后量子密码标准中，就有两项依赖这类数学难题。按照现行密码标准选用的参数，用这套算法破解密码，反倒比此前已知的方法更费劲。密码学事件审查小组（",rss
