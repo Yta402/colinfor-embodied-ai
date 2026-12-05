@@ -7551,3 +7551,31 @@
 <p>12 月 2 日，NSA 发布了一份紧急公告，要求美国国家安全系统立即加快密码迁移。当天深夜，OpenAI、Anthropic、谷歌、微软、苹果、亚马逊、Cloudflare 和甲骨文 8 家美国科技巨头，罕见地发表联合声明：支持美国政府的最新指导意见，敦促各机构尽快启用后量子密码。</p>
 <p>2024 年 8 月，NIST 发布了首批后量子密码标准，其中分别用于建立密钥和数字签名的两项标准都基于格密码学。今年 10 月底，NIST 又发布了一份迁移指南，计划从 2030 年起逐步淘汰易受量子攻击的公钥密码算法，到 2035 年完成相关密码标准的过渡。密码学家总算找到了合适的替代方案。</p>
 <p>11 月 30 日，Anthropic 又公开了由一款内部 Claude 模型参与完成的 4 篇数学论文。其中一篇提出了一种新的量子算法，理论上能更高效地求解某些具有特殊数学结构的格问题。偏偏 NIST 好不容易选定的后量子密码标准中，就有两项依赖这类数学难题。按照现行密码标准选用的参数，用这套算法破解密码，反倒比此前已知的方法更费劲。密码学事件审查小组（",rss
+2026-12-04 17:00:01+00:00,IEEE Spectrum Robotics,Video Friday: The Robot You’ll Want to Hug,https://spectrum.ieee.org/video-friday-general-purpose-robot,,,"<p><span>Video Friday is your weekly selection of awesome robotics videos, collected by your friends at </span><em>IEEE Spectrum</em><span> robotics. We also …</span></p>",rss
+"Sat, 05 Dec 2026 08:10:10 +0800",极客公园,传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道,http://www.geekpark.net/news/374930,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/ab/0b/ab0bb090c4068bb24244e90444e37852.png"" /></p>
+<div class=""general-article"" id=""content"">
+<h2>特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本</h2>
+<p>12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/df/a1/dfa15734f757934e99ff7bb4838fe695.jpeg"" /></p>
+<p>据报道，套件售价维持 6.4 万元。该功能可在驾驶员监管下辅助完成变道、通过路口、进出匝道等任务。特斯拉强调，使用时驾驶员仍须负责行车安全，车辆不会因此实现自动驾驶。（来源：每日经济新闻）</p>
+</div>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/95/9b/959b86db656c11c240135c1d2231d24f.png"" /></p>
+<div class=""general-article"" id=""content"">
+<h2>抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体</h2>
+<p>12 月 3 日，抖音开放平台在 宣布推出官方命令行工具 Douyin CLI，并开放抖音 CLI、AI 分身 CLI 和兴趣卡 CLI 三项能力。</p>
+<p>该工具希望把用户抖音账号与 AI Agent 连接起来。接入后，用户可以用自然语言向 Agent 发出指令，完成作品分析、视频投稿以及评论互动等操作。AI 分身 CLI 支持创建和管理抖音 AI 分身，让 AI 参与账号内容运营。</p>
+<p>授权完成后，AI Agent 可读取账号的视频浏览、点赞、收藏、评论等互动记录，也能获取直播观看记录、关注列表、搜索历史、个人资料和作品内容。用户还可通过自然语言指令，让 Agent 代为发布视频作品、发表评论和发送消息。</p>
+<p>AI 分身 CLI 侧重账号运营，支持创建抖音 AI 分身，并允许借助第三方工具调整分身人设、管理相关内容与互动。兴趣卡 CLI 则面向 AI 互动内容创作，用户用文字描述即可生成兴趣卡项目，再继续修改和发布。（来源：ITBears）</p>
+<p>&nbsp;</p>
+<h2>特斯拉 Optimus 人形机器人，2027 年四季度拟规模量产</h2>
+<p>12 月 4 日，特斯拉 CEO 埃隆&middot;马斯克在特斯拉 2026 年度股东大会上表示，通用型 Optimus 人形机器人有望在大约一年后上市。</p>
+<p>马斯克还提到，从长远看，Optimus 人形机器人预计将贡献特斯拉收入的 80%。他用《星球大战》中的 C-3PO 和 R2-D2 作比，认为个人机器人会成为许多消费者想要拥有的产品。</p>
+<p>关于量产节奏，马斯克称，制造 Optimus 比开发原型更具挑战。特斯拉预计在明年第四季度之前生产出功能完备的机器人，并让其进入大规模生产阶段。</p>
+<p>他进一步说明，Optimus 中几乎所有部件都是全新的，因此特斯拉需要自行生产这些部件，或者寻找供应商协助制造。（来源：ITBears）</p>
+<p>&nbsp;</p>
+<h2>OpenAI 要求员工将营收增长作为 IPO 前首要目标</h2>
+<p>12 月 5 日，据 OpenAI 发给员工的备忘录显示，OpenAI 正将战略重心从扩大用户规模转向短期营收增长，为预计明年进行的 IPO 做准备。</p>
+<p>公司将以「折现营收」（Time-discounted revenue）作为核心指标，要求员工评估各项项目对营收的贡献。不过，OpenAI 目前尚未达到今年第四季度的营收目标，正努力在激烈的 AI 竞争中提振销售势头。（格隆汇）</p>
+<header>
+<h2>&nbsp;</h2>
+<h2>特朗普再次力挺黄仁勋",rss
