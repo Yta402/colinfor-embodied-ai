@@ -1,17 +1,21 @@
 {
-  "date": "2026-12-05",
-  "collected": 50,
-  "deduped": 50,
+  "date": "2026-12-06",
+  "collected": 57,
+  "deduped": 57,
   "tagged": 0,
   "report": {
     "sources": [
+      {
+        "name": "艾邦机器人",
+        "count": 8
+      },
       {
         "name": "IEEE Spectrum Robotics",
         "count": 26
       },
       {
-        "name": "量子位",
-        "count": 3
+        "name": "InfoQ 机器人",
+        "count": 1
       },
       {
         "name": "极客公园",
@@ -19,6 +23,10 @@
       },
       {
         "name": "TechCrunch AI",
+        "count": 1
+      },
+      {
+        "name": "The Verge AI",
         "count": 1
       }
     ],
