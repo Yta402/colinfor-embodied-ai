@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
-  "collected": 57,
-  "deduped": 57,
+  "date": "2026-12-07",
+  "collected": 56,
+  "deduped": 56,
   "tagged": 0,
   "report": {
     "sources": [
@@ -20,10 +20,6 @@
       {
         "name": "极客公园",
         "count": 20
-      },
-      {
-        "name": "TechCrunch AI",
-        "count": 1
       },
       {
         "name": "The Verge AI",
