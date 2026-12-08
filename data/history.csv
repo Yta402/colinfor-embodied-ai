@@ -7661,3 +7661,79 @@
 <p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/49/c1/49c16e846cfa8b1cb53a6fd34edff556.png"" /></",rss
 2026-12-05T10:00:00-05:00,The Verge AI,"How to train your robot, with Odyssey CEO Oliver Cameron",https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation,,,"We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",rss
 "Mon, 07 Dec 2026 02:13:52 +0000",艾邦机器人,2.05m！全球最高全尺寸双足人形机器人“鸿鹄贰号”重磅发布,https://www.aibangbots.com/a/15065,,,近日，成都人形机器人创新中心（以下简称创新中心）正式推出面向工业、工程级的全尺寸人形机器人——鸿鹄贰号。作为全 [&#8230;],rss
+"Tue, 08 Dec 2026 03:31:07 +0000",艾邦机器人,触觉赋能，智控未来｜知行CTAG2F90-D-T触觉感知手全新发布,https://www.aibangbots.com/a/15085,,,随着工业自动化与人形机器人加速落地，末端执行器面临的作业环境愈发复杂。在3C精密装配、柔性分拣及人形机器人操作 [&#8230;],rss
+"Tue, 08 Dec 2026 08:41:13 +0800",极客公园,SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道,http://www.geekpark.net/news/375031,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/85/4f/854f3305c942720b961e45900085470a.png"" /></p>
+<h1><strong>特斯拉与 SpaceX 终止合并评估，盘前跌超 10%</strong></h1>
+<p>SpaceX 在提交给美国证券交易委员会的文件中披露，董事会特别委员会此前曾评估与特斯拉合并的可能性，但双方未能就交易价格及其他条款达成一致，决定终止合并方案评估，并解散特别委员会。SpaceX 表示，未来将继续执行独立运营的战略与使命。</p>
+<p>此前，马斯克于 10 月 20 日确认双方董事会已成立独立特别委员会，探讨潜在合并事宜。按当时收盘价计算，SpaceX 与特斯拉合计估值约 3.5 万亿美元，若交易达成，将成为史上规模最大的并购交易之一。（来源：IT 之家）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/d4/57/d457d3b9e0a3a4d47c55fd796f43f131.png"" /></p>
+<h1>蓝色起源首次引入外部资本，英伟达、OpenAI 等入局，估值达 1400 亿美元</h1>
+<p>12 月 7 日消息，杰夫&middot;贝索斯旗下蓝色起源完成超 100 亿美元融资，这也是该公司第一次面向外部投资者募资，投后估值约 1400 亿美元。本轮融资由 Coatue 和贝索斯共同领投，阵容包含 OpenAI、英伟达、亚马逊，摩根大通、高盛、富达等机构也参与其中。</p>
+<p>蓝色起源 CEO 戴夫&middot;林普表示，本轮融资是公司发展的重要里程碑，代表投资者认可其发展使命与团队实力，这只是发展路上重要一步，并非终点。</p>
+<p>这笔资金将重点用于多项业务落地，推进新格伦火箭实现高频发射，同时支撑 TeraWave 卫星互联网服务的制造部署，以及「Project Sunrise」轨道数据中心系统的研发建设。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>英伟达、微软与 OpenAI 成立联盟，推动 AI 智能体互通</h1>
+<p>英伟达、微软和 OpenAI 于 12 月 8 日宣布成立新联盟，旨在推动不同 AI 智能体之间的数据与上下文信息互通，降低技术落地和管理难度。参与方还包括效率软件初创公司 Notion。</p>
+<p>联盟成员承诺加大对现有及新标准的支持，并发布公开倡议，邀请更多机构加入。即使 AI 软件厂商不加入联盟，也可以通过应用程序接口（API）提升产品兼容性，推动不同平台的智能体协同工作。（来源：财联社）</p>
+<p>&nbsp;</p>
+<h1>OpenAI Altman 称密码学是「重大国家安全议题」，美国政府有权监管</h1>
+<p>OpenAI 首席执行官 Sam Altman 近日在播客节目《The a16z Show》中表示，密码学是「重大的国家安全议题」，美国政府应当对相关领域制定规则。他认为，密码学研究的开展地点和方式都将受到政府高度关注，开发新型加密算法需要政府与企业建立更紧密的合作关系。</p>
+<p>此前有报道称，美国国家安全局正在考虑对敏感密码学研究实施限制，包括要求相关 AI 研究人员取得安全许可，并限制商业化 AI 模型发现加密算法漏洞的能力。相关机构还可能要求 AI 公司在披露重大密码学研究成果前进行报告，目前具体执行方式尚不明确。</p>
+<p>Altman 指出，AI 模型的数学能力正在快速提升，未来可能发现加密系统中的重大漏洞。他认为无需对此过度恐慌，但应尽快推动向更安全的加密系统转型。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1><strong>英伟达 AI 服务器暂停出货传闻发酵，华硕与仁宝称业务正常</strong></h1>
+<p>英伟达被传要求中国台湾服务器组装厂商华硕、仁宝暂停搭载先进芯片的 AI 服务器出货，并加强全球贸易合规审查，以核查产品最终目的地及用户。对此，华硕与仁宝 12 月 6 日先后发布公告，否认相关报道，称服务器业务运营及出货均正常。</p>
+<p>仁宝表示，公司严格遵守各国出口管制法规，并与客户及供应链伙伴落实合规审查。目前，英业达、广达、纬创、鸿海等其他主要中国台湾 AI 服务器制造商尚未对此传闻作出正式回应。</p>
+<p>业内人士分析，此次审查可能主要针对存在疑虑的客户，其他客户仍可正常出货。不过，部分已经获批但尚未实际发货",rss
+"Tue, 08 Dec 2026 01:43:52 +0800",极客公园,2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了,http://www.geekpark.net/news/375030,,,"<div>
+<div class=""ace-line ace-line old-record-id-doxcnldpfQwgaYUVG5OJj1eU7cd""><strong>作者｜Cynthia</strong></div>
+<div class=""ace-line ace-line old-record-id-doxcnlj3rCvv9iwdcPx1zIGFOme""><strong>编辑｜郑玄</strong></div>
+</div>
+<p>就在前不久，我们编辑部拿到了 MiniMax 一款<strong>内部代号 M78</strong>的模型测试名额。</p>
+<p>几轮实测下来，我们一致认为，至少在前端、视觉编程等方向，这款模型有很大概率冲击国模 SOTA，甚至和 GPT 6.2 Astra、Claude fable5.2 坐一桌。</p>
+<p>但对比到一半，大家突然发现，好像有一点点不对。</p>
+<p>M78 是什么？是传说中的光之国，是距离地球 300 万光年，猎户座最明亮的弥漫反射星云，还是「光之国」奥特曼的老家。至于奥特曼在如今的大模型圈子里还有什么别的意思，不必多说。</p>
+<p><strong>而关于 M78 的真实身份，相信到了今天大家也猜到了，正是 MiniMax 在外网直接炸场的 2.74 万亿总参数旗舰模型&mdash;&mdash;Minimax M4。</strong></p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/7d/a0/7da066a5b5589c60854c199c8e37c5f5.png"" /></p>
+<p><strong>那么问题来了，这款模型实力到底有多强，才会玩这个梗？</strong></p>
+<h1 style=""text-align: center;""><strong><em>01</em></strong></h1>
+<p style=""text-align: center;""><strong>三道测试：</strong></p>
+<p style=""text-align: center;""><strong>M4 把开源模型带到了新高度</strong></p>
+<p>过去，很多人测模型能力，还停留在写代码就刷 LeetCode，做动画就测鹈鹕骑自行车的老梗。但说实话，这些玩具题，现在随便一个开源 70B 模型都能写得有模有样。</p>
+<p><strong>真正能拉开身位的，还得是从 0 到 1 的复杂创意工程落地</strong>。这些项目，不仅需求模糊、链路冗长，而且横跨建模、渲染、物理规律、交互、音效、性能、coding 优化多个环节，任何一个节点掉链子，成品直接垮掉。</p>
+<p>所以，这次我直接给了 M4 三套难度递增的全栈项目，仅凭简单文字描述，不带任何参考，看它能产出什么样的效果。</p>
+<p><strong>第一关：Pro Max 版鹈鹕骑自行车，但这只是创意工程的及格线</strong></p>
+<p><strong>老规矩，不能在鹈鹕骑自行车上实现超越的模型，都是耍流氓。</strong>但我们这次整点高难度的：一只鹈鹕骑从破壳而出、蹒跚学步，到骑自行车，再到摩托车、小汽车、火箭，载具要自然变化，环境也要根据交通工具的不同做切换，另外还要搭配流畅的配乐</p>
+<p>多数宣称 SOTA 的模型，遇到这个问题，要么干脆支撑不了这么复杂的变化，要么音效与速度脱节，再要么环境变化生硬的像我的大学教授在切 PPT。</p>
+<p>但这是 M4 的输出：</p>
+<p></p>
+<p>鹈鹕的运动轨迹全程自然流畅，载具与环境的变化配套，甚至运动速度也在根据载具的不同而发生变化。放在过去，这是一个中级前端 + 3D 开发工程师，花两天才能做出来的 Demo 水准。</p>
+<p>当然，我的这个测试，相比真正的大神，还是有些小巫见大巫了。大神已经用 M4 把鹈鹕骑自行车上升到了人类文明史的高度，这让普通人还怎么打？</p>
+<p></p>
+<p>所以我不死心，又增加了更变态的第二关。</p>
+<p><strong>第二关：疯狂化学实验室，知识逻辑 + 交互工程的双重 buff</strong></p>
+<p>如果说鹈鹕骑自行车考的是工程实现，这道题考的就是<strong>专业知识 + 状态管理 + 交互设计</strong>的综合能力。</p>
+<p>需求很简单：左半屏 118 号元素周期表，右半屏反应皿，拖拽左边两种元素到右边后，系统要自动判断能否反应，并给出对应的反应条件、产物、方程式，然后配对应动画和声效。",rss
+"Mon, 07 Dec 2026 22:19:00 +0800",极客公园,国产大模型，出了一口恶气,http://www.geekpark.net/news/375027,,,"<div>
+<div class=""ace-line ace-line old-record-id-doxcnHXQIzb5toLhDLltMHuCXPf""><strong>作者｜宇航猿</strong></div>
+<div class=""ace-line ace-line old-record-id-doxcnt2JiY8hM4d9k9aQEDonKHf""><strong>编辑｜靖宇</strong></div>
+</div>
+<p>刚刚过去的 11 月底，中国大模型圈子里弥漫着一股低气压。</p>
+<p>一头是海外巨头收紧了反蒸馏防线。10 月中旬，Anthropic 升级防护，声称把平台上疑似外部提取的推理数据压低了九成以上；到了 11 月 20 日，OpenAI 新版使用政策正式生效，明令禁止用它的模型输出去训练竞品、搭建强化学习环境或提供评分反馈。很快，外媒就传出国内部分团队研发成本抬升、被迫寻找替代方案的消息。</p>
+<p>另一头，外部算力供应的口子也在迅速收紧。11 月起，海外云端租卡通道面临更严审核。进入 12 月第一周，英伟达 CEO 黄仁勋在 1 日和 3 日连赴两场美国国会听证会，公开承诺升级供应链合规审查与芯片位置核验工具。12 月 4 日，英伟达股价单日大跌近 8%。<strong>行业里几乎形成了一个共识，靠海外租卡或非正规渠道获取高端算力的路径正在彻底关闭</strong>。</p>
+<p>「缺卡加反蒸馏，国产模型迎来至暗时刻」，类似的悲观论调在社交媒体上迅速发酵。甚至有人断定，离了外部数据输血和高端显卡，国内大模型的迭代马上就要停滞。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/ff/72/ff7245e657af99929d7b1b0e06dd6a54.png"" /></p>
+<p>MiniMax 新模型跑分对比｜图片来源：MiniMax</p>
+<p>结果话音刚落，12 月 1 日到 4 日这短短四天里，DeepSeek、MiniMax 和阿里通义千问接连甩出三张硬牌，帮国产模型出了一口恶气。</p>
+<p>必须提前说清楚一件事，MiniMax 和千问这次拿出的新模型，研发周期都横跨数月，远早于 10 月到 11 月这轮反蒸馏收紧，绝非临时赶工出来的仓促反击。</p>
+<p><strong>这四天密集亮出的工程底牌，实打实地回击了「国产模型只会靠蒸馏抄作业」的傲慢偏见。</strong>当堆砌算力的粗放老路走不通，中国工程师正在用极致到底层的架构改造，趟出一条全新的生存路径。</p>
+<h1 style=""text-align: center;""><strong><em>01</em></strong></h1>
+<p style=""text-align: center;""><strong>在国产卡上硬刚「算力墙」</strong></p>
+<p>12 月 3 日深夜，<strong>MiniMax 发布了原生多模态大模型 M4</strong>，同步曝光了 78 页的技术报告。报告标题非常坦诚，《算力约束下的智能扩展》。</p>
+<p>这是一款总参数达 2.74 万亿、单 token 激活 660 亿参数的巨无霸，在 30 项主流评测里拿下了 27 项开源第一。在模拟人类操作电脑桌面的 OSWorld v2.1 测试中，它拿到了 80.0 分，逼近海外顶级闭源水准。不过报告里也大方承认，在极长程的复杂软件工程任务上，M4 距离 Claude Opus 5.5 和 Fable 5.2 等最顶尖闭源旗舰仍有明显差距。</p>
+<p>真正让技术圈兴奋的，是这个新模型跑起来的方式。</p>
+<p>过去大家聊国产芯片的短板，总盯着峰值算力看。但在真实的大模型研发和部署里，最卡脖子的其实是高带宽显存（HBM）的容量。现在的智能体任务动辄要连续执行几十上百轮，支持 100 万 token 上下文的模型在干活时，会产生海量的历史记忆缓存（KV Cache）。这些缓存全堆在昂贵的显存里，很快就会把显存撑爆。</p>
+<p>既然显存不够又贵，<strong>MiniMax 的解法非常直接，把绝大部分历史缓存搬到廉价的固态硬盘（SSD）里去</strong>。</p>
+<p>做这件事最大的难点在于速度。固态硬盘的读写速度比显存慢得多，硬搬过去会让模型卡成幻灯片。为了解决延迟，MiniMax 自研了新一代稀疏注意力机制 MSA2，和缓存系统 MFlashKV。</p>
+<p>这套系统分两步走。第一步是极致瘦身，把单个 token 的显存占用，直接压缩到上一代的四分之一，",rss
+"Mon, 07 Dec 2026 13:00:00 +0000",TechCrunch AI,"QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/,,,QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.,rss
