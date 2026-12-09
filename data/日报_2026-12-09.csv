@@ -1,0 +1,52 @@
+﻿日期,账号,标题,链接,摘要,标签,正文,来源
+"Wed, 09 Dec 2026 03:15:19 +0000",艾邦机器人,超仿生人形机器人营业员“小优”发布，首站亮相中国电信数智科技生态大会,https://www.aibangbots.com/a/15111,,,Dream with Robots,rss
+"Wed, 09 Dec 2026 03:15:06 +0000",艾邦机器人,灵动佳芯完成超亿元A轮融资,https://www.aibangbots.com/a/15118,,,融资资金将重点投入柔性薄膜传感器在具身智能、锂电池安全等场景的研发与产业化。,rss
+"Wed, 09 Dec 2026 10:00:00 GMT",InfoQ 机器人,当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京,https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&utm_medium=article,,,"<div align=""right""><a href=""https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&amp;utm_medium=article"">点击查看原文></a></div>",rss
+"Wed, 09 Dec 2026 08:00:00 GMT",InfoQ 机器人,2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊,https://www.infoq.cn/article/kupGRTduJe8RMW5qizd9?utm_source=rss&utm_medium=article,,,"<div align=""right""><a href=""https://www.infoq.cn/article/kupGRTduJe8RMW5qizd9?utm_source=rss&amp;utm_medium=article"">点击查看原文></a></div>",rss
+"Wed, 09 Dec 2026 14:02:00 +0800",极客公园,不是「用 AI 改造一切」，而是「为 AI 改造一切」,http://www.geekpark.net/news/375115,,,"<p>​上周末极客公园举办了今年的创新大会，我分享了一些来自社区的、从创业者身上得到的观察与思考。也在这里把它分享出来，和大家一起讨论。</p>
+<p><img src=""https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=Y2QxZGFlNjBkOTJjOTFkZWU4MzIzNDAyYTAxMjQ0YTJfMXNaUXk2MnRFS0hOSnIyWmtjSzFsUDN2OWVHdU5PcktfVG9rZW46VmVkMWJZamN0b3dGem94MWRDaWNNRG1sbkJoXzE3OTY3OTU3NDA6MTc5Njc5OTM0MF9WNA&amp;add_watermark=true&amp;scene_type=CCM"" /></p>
+<p>过去这四年，相信大家都有一个共同的感受：技术发展的速度实在太快了，我们仿佛走过了一段人类历史上斜率前所未有的上升曲线。与此同时，技术的扩散也快得惊人。短短四年时间，全球已经有 20 亿人在使用 AI，这超过了过去每一次技术变革的扩散速度。</p>
+<p>但另一方面，社区里很多一线的 Builder 和创业者，内心其实都有过一些真实甚至有点「不爽」的吐槽：技术跑得这么快，可所谓<strong>「价值创造的扩散」似乎还没有真正展开</strong>。今天一说起 AI 创造的价值，好像还都集中在那几家大公司手里。</p>
+<p><img src=""https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=ZThmMzEwZjQ1N2JlZmJlMDU2OWE2ZTFiZDEwNzAwNjFfMnp0NWtJM25zcVhrNjcyUFA4QWVyY3EzOEZOV1ZFN1dfVG9rZW46RW93OWJxMlAxb2tkbEp4ang0SWNJdkpublpiXzE3OTY3OTU3NDA6MTc5Njc5OTM0MF9WNA&amp;add_watermark=true&amp;scene_type=CCM"" /></p>
+<p>为什么会这样？我也在跟社区里的创业者和 Builder 们持续探讨这个问题，也不妨可以回到历史的进程里去看一看。</p>
+<p>&nbsp;</p>
+<h3>移动互联网浪潮是一马平川，AI 这次却是层峦叠嶂</h3>
+<p>极客公园成立于 2010 年，正是移动互联网刚刚萌芽的时候，也经历了移动互联网的完整周期。</p>
+<p>移动互联网作为一次技术升级和跃迁，本质上带来的是<strong>「连接扩散」</strong>。它的前面是 PC 互联网，后面连接着智能社会带来的物联网，它在中间起到了承上启下的作用，让人的连接数量一下子上升了一个量级。</p>
+<p>那一次大的技术跃迁确实带来了很多机会，而且有一个非常有意思的现象：能够拿到价值创造扩散红利的新生公司，往往在非常短的窗口期内就集中涌现出来了。今天我们仍在使用的很多平台级应用，它们的诞生时间其实高度集中&mdash;&mdash;几乎都是在 2010 年到 2013 年这三年左右的时间里集中诞生的。当然，它们后来成长为巨头还花了很多年，但在最初那几年，新平台集中出现的时间密度极高。</p>
+<p><img src=""https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=ZjJiYzkyNjdiZWYxYTllN2RlNGE4MWNjYWYyYTE0OWJfOFhLR29uT0t3WVdSdGhCelZHR1o1TjJjZmhqcEhBN2NfVG9rZW46RGR3MmJzejV5bzI1bHV4bUJJWGNJMkQ0blBkXzE3OTY3OTU3NDA6MTc5Njc5OTM0MF9WNA&amp;add_watermark=true&amp;scene_type=CCM"" /></p>
+<p>原因在于，<strong>当移动互联网完成那次技术跃迁之后，「连接」就变成了一个确定的底层技术常量</strong>。在这个基础上，创业者只需要在业务维度里选一个点作为自己的变量，去打磨不同的产品形态、去定义新的商业模式，就能切出一部分价值，在这个过程中建立起自己的位置。</p>
+<p>早在 2012 年，美团创始人王兴来到极客公园创新大会分享时，就谈到过他 2009 年创业时对时机和方式的思考，也就是著名的「四纵三横」理论&mdash;&mdash;「四纵」是娱乐、信息、通信、商务这些不同的需求方向，「三横」是搜索、社交、移动互联网这些每五年左右的一次",rss
+"Wed, 09 Dec 2026 10:26:51 +0800",极客公园,姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？,http://www.geekpark.net/news/375094,,,"<p style=""text-align: left;""><span style=""font-weight: bold; color: #9ebbfe;"">作者｜Moonshot </span></p>
+<p style=""text-align: left;""><span style=""font-weight: bold; color: #9ebbfe;"">编辑｜靖宇</span></p>
+<p style=""text-align: left;"">过去两年，AI Agent 的发展很大程度上围绕着生产力展开。从编程、数据分析到内容创作，AI 正在进入原本由人类完成的工作流程。</p>
+<p style=""text-align: left;"">无论是衡量产品价值，还是计算商业回报，这类 Agent 都有一套相对清晰的逻辑：它能够替代多少劳动力，节省多少时间，又能带来多少效率提升。</p>
+<p style=""text-align: left;"">但当 Agent 从工作场景走向个人生活，这套逻辑就不太适用了。</p>
+<p style=""text-align: left;"">2026 年，随着 Meta Muse 等产品的出现，Personal Agent（个人智能体，以下简称「PA」）逐渐成为 AI 行业新的讨论焦点。相比以完成单次任务为目标的传统 Agent，Personal Agent 更强调以人为中心，持续理解用户的状态、目标和上下文，并围绕长期事务提供服务。</p>
+<p style=""text-align: left;"">随之而来的，是一系列尚未形成共识的问题：通用 PA 和垂直 PA 会如何分工？用户愿意为什么样的个人服务付费？当越来越多的 AI 产品具备记忆能力，真正的产品壁垒又是什么？</p>
+<p style=""text-align: left;"">对于这些问题，OPPO AI 新硬件实验室负责人姜昱辰，有一个不同于单纯强调数据积累的判断： <span style=""font-weight: bold;"">上下文本身并不构成壁垒，真正的壁垒在于让用户和 Agent 持续变好。</span></p>
+<p style=""text-align: left;"">从「一键闪记」「小布记忆」到个性化主动服务，OPPO 过去两年在手机上积累了一系列关于个人 AI 的产品实践。但手机屏幕所能获取的信息，终究只是一个人生活的局部。大量线下沟通、临时产生的想法，以及散落在不同时间和场景中的信息，仍然难以被连续地理解和利用。</p>
+<p style=""text-align: left;"">这也是 OPPO 开始探索手机之外的 AI 硬件的原因。今年推出的 OPPO AI 心力球，是一款重量仅为 9.8 克、支持最长 24 小时连续记录的可穿戴设备。相比单纯的录音和会议纪要工具，它更希望通过持续感知，帮助用户跟进事务、复盘经历，并从中获得长期成长。</p>
+<p style=""text-align: center;""><img height=""720"" src=""https://imgslim.geekpark.net/uploads/image/file/33/09/3309a7e1c450e778f4aab4da63882da6.png"" /></p>
+<p style=""text-align: left;""><span style=""color: #bbbfc4;"">OPPO 的 Personal AI 硬件心力球｜图片来源：极客公园</span></p>
+<p style=""text-align: left;"">12 月 5 日，在极客公园创新大会 IF 2027 上，OPPO AI 新硬件实验室负责人姜昱辰分享了团队自 2024 年开始探索 Personal AI 以来形成的十大判断，并结合心力球的产品实践和早期用户案例，讨论了个人智能体的市场需求、商业模式、竞争壁垒，以及 AI 硬件如何真正创造持续性的用户价值。</p>
+<p style=""text-align: center;""><img height=""1920"" src=""https://imgslim.geekpark.net/uploads/image/file/3a/ab/3aab95ac0e0906aebceda445beab04cd.png"" /></p>
+<p>&nbsp;</p>
+<p style=""text-align: left;""><span style=""font-weight: bold;"">以下为姜昱辰的演讲实录，经编辑整理：</span></p>
+<p style=""text-align: left;"">大家好，很高兴回到极客公园的",rss
+"Wed, 09 Dec 2026 07:48:38 +0800",极客公园,字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道,http://www.geekpark.net/news/375087,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/5b/5b/5b5be0680f95630e4d9e9813ebad9767.png"" /></p>
+<h1>字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战</h1>
+<p>12 月 8 日消息，字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。</p>
+<p>此次调整涉及信息平台和 AI 两大业务领域。信息平台业务方面，字节跳动将抖音、TikTok、今日头条、番茄小说和红果短剧等产品的产品战略、研发及算法团队整合，<strong>分别由支颖、梁宇明和刘作涛负责</strong>。AI 业务方面，<strong>公司 CEO 梁汝波兼任大模型部门负责人</strong>，<strong>「创造力服务平台」负责人谭待则向梁汝波汇报</strong>。</p>
+<p>具体来看，新成立的「产品战略」部门由支颖统筹各产品的业务规划。<strong>抖音和 TikTok 产品团队仍分别向北京字节跳动董事长张利东和 TikTok CEO 周受资汇报，同时虚线向支颖汇报；番茄小说、红果短剧和今日头条负责人张超转向支颖汇报，剪映 CapCut 业务团队也转向支颖汇报</strong>。抖音原业务负责人韩尚佑将转向 AI 新业务孵化，剪映 CapCut 原负责人张楠（Kelly）则转为管理顾问，参与公司管理与文化相关工作。</p>
+<p>研发和算法团队也进行了相应调整。梁宇明负责「信息平台工程研发」团队，统筹各信息平台业务的研发和工程架构工作，并向字节跳动技术负责人洪定坤汇报。刘作涛负责「信息平台算法」团队，向公司 CEO 梁汝波汇报。此外，叶剑烨负责非中国信息和交易平台的安全、隐私及合规工作，向周受资汇报。</p>
+<p>在 AI 业务方面，<strong>梁汝波兼任 Seed Model 部门负责人，吴永辉、项亮、时光、朱文佳等向其汇报。为推动 AI to B 业务发展</strong>，加强「创造力服务平台」与公司各职能部门的协调，负责人谭待也调整为向梁汝波汇报，同时虚线向张利东和周受资汇报。</p>
+<p>字节跳动 CEO 梁汝波在全员邮件中表示，职能化是公司成立初期就确立的组织模式。过去几年，由于业务扩张以及应对复杂外部挑战，公司在组织方式上做出了一些折中，部分业务线采用了偏事业部制的运营方式。</p>
+<p>梁汝波表示，随着新一代技术浪潮到来，字节需要重新加强产品与技术的职能化。他认为，信息平台以及豆包、即梦、MaaS 等新兴业务，底层都在通过更大规模、更高效率的计算换取更强的智能。从推荐到对话，从编程办公到科学研究，计算规模和效率的提升都有机会推动业务实现新的演化突破。（来源：新浪科技）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/01/d2/01d2b7d0974346de0d3ca3fddf633162.png"" /></p>
+<h1>消息称蚂蚁整合灵光阿宝，加码个人智能体</h1>
+<p>12 月 8 日消息，据《科创板日报》今天报道，蚂蚁集团进一步聚焦 Personal Agent（个人智能体）领域的产品探索，近日已整合灵光、阿宝产研团队，成立新的灵光团队，以更集中地投入个人智能体产品创新。<strong>新团队由灵光负责人蔡伟负责</strong>。</p>
+<p>据报道，作为蚂蚁面向个人智能体赛道的核心产品，灵光已展现出较强的市场认可。其 2.0 版本定位于「能管事的个人 AI 助理」，上线两周事务托管量超过 300 万项、任务执行量超过 1100 万次，用户规模突破 2000 万。</p>
+<p>目前，灵光用户已突破 2000 万，自今年 10 月 27 日灵光 2.0 上线以来，一周内已帮助用户管理超 116 万项事务，执行超 360 万次任务。（来源：科创板日报）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/31/a1/31a1f3dd970d34796114389f68bc172a.png"" /></p>
+<h1>段永平：Claude 已经写了 99% 的代码，码农的工作大概是没了</",rss
