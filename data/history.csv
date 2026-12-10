@@ -7788,3 +7788,96 @@
 <p>目前，灵光用户已突破 2000 万，自今年 10 月 27 日灵光 2.0 上线以来，一周内已帮助用户管理超 116 万项事务，执行超 360 万次任务。（来源：科创板日报）</p>
 <p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/31/a1/31a1f3dd970d34796114389f68bc172a.png"" /></p>
 <h1>段永平：Claude 已经写了 99% 的代码，码农的工作大概是没了</",rss
+"Wed, 09 Dec 2026 15:49:30 +0000",量子位,国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！,https://www.qbitai.com/2026/12/516225.html,,,高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。,rss
+"Thu, 10 Dec 2026 19:24:24 +0800",极客公园,当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」,http://www.geekpark.net/news/375231,,,"<p>今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。</p><p>在数据分析师和开发者圈子里，它早就小有名气，但这一次待遇明显不一样了：DuckLAB 联合创始人 Hannes Mühleisen 连续两天登上大会主舞台。AWS CEO Matt Garman 一再强调 DuckDB 的重要性：「未来，AWS 希望开发者和 AI Agent 用同一套 DuckDB 查询语言，就能把亚马逊旗下各种数据分析服务都调动起来。」</p><p>「为 Agent 重构云基础设施」，是贯穿今年大会的主线。芯片决定了大模型跑得多快，但一个 Agent 能不能真替人干活，还得看它能不能从企业自己的数据库里找到答案。老板随口问一句「上个月收入怎么少了」，大模型张口就能编出十种听起来头头是道的猜测；可要想找到真正的原因，还得老老实实去查订单、退款和回款记录。</p><p>数据库，就这么成了 Agent 基础设施里绕不开的一环。</p><p>三个月前，亚马逊收购了 DuckDB 背后的阿姆斯特丹公司 DuckLabs，同时承诺 DuckDB 继续开源。据 AWS 披露，到今年 12 月初，它的月下载量已经超过 1 亿次。</p><p>在拉斯维加斯，AWS 用行动印证了所有外部观察者对这笔收购的意图的猜测：<strong>AWS 想把这个原本让人在笔记本上就能搞定数据分析的高效工具，变成 Agent 查数据时最好用的引擎。</strong></p><p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/57/32/57324f5e38365ad85a8bb0721a86c4f0.jpg"" /></p><h1>一台笔记本，凭什么干数据仓库的活？</h1><p>理解 DuckDB，可以从一杯咖啡说起。</p><p>顾客付完款，收银系统得立刻记下谁买了什么、付了多少钱。哪怕早高峰一万人同时下单，每一笔也绝不能记错——这是最常见的数据库工作，是我们早已习以为常的数字生活。</p><p>可到了月底总部开会，老板突然问一句「哪些门店的老顾客最近来得少了」，就变成了一个更有挑战性的工作：数据分析师得把过去几个月的订单全翻出来，把同一个人在不同门店的消费串在一起看，找到这个问题的的答案。</p><p>DuckDB 专攻的就是后面这类分析型问题。</p><p>以前，大公司干这事往往要建一套庞大的数据仓库，定期把各个业务系统的数据汇集过去，等待用户查询。DuckDB 让人上头的地方在于「零门槛」，拿到文件就能直接开工。哪怕一年的订单散落在十二个文件里，分析师也能在自己的笔记本上直接写 SQL，把它们当成一张表来算。开发者甚至能把 DuckDB 直接嵌进自己的应用里，省去了单独部署、维护一套数据库服务的麻烦。</p><p>一台普通电脑，怎么就能搞定这么庞大的工作量？背后是因为 DuckDB 与传统数据库的两个不同：</p><ul><li><strong>化整为零</strong>：DuckDB 会把数据切成刚好能塞进处理器缓存的小批次，一批接一批地高速算完，不让 CPU 干等。</li><li><strong>按需读取</strong>：如果订单文件是按列存的，统计复购率时，它只读「顾客编号、门店、日期」这三列，至于「少冰、去糖、放门口」这类配送备注，看都不看直接跳过。</li></ul><p>Mühleisen 在演讲中给出了一组数字：现实中至少 95% 的查询，处理的数据量都不到 300 GB。企业硬盘里确实存着海量数据，但日常绝大多数问题，其实只需要用到其中很小一部分。杀鸡本就不用牛刀，<strong>把单机效率榨干，搞定过去需要大型服务器支持的计算需求</strong>，正是 DuckDB 最让数据分析师和开发者着迷的地方。</p><p>过去，最先爽到的是人类分析师；今天，Agent 也成了受益者。利用 DuckDB，Agent 干活到一半，拿到一个文件，可以自己翻翻里面有什么、算出结果，再决定下一步干什么。</p><p>Mühleisen 还分享了一个实用的小设计：写错 SQL 时，DuckDB 不会冷冰冰地甩出一句「报错」，而是会在提示里给出修改线索。对人来说，这省了一次翻文档的工夫；对 Agent 来说，这简直是救命稻草——它能顺着提示自己改写代码，把任务接着跑下去，不至于卡死在原地。</p><h1>从笔记本小工具，到 AWS 的通用查询引擎</h1><p>大会第三天的 Keynote，Mühleisen 带了一组数据上台：一整年的美国水域船舶定位记录——365 个文件，加起来约 3",rss
+"Thu, 10 Dec 2026 19:07:24 +0800",极客公园,一只售价 1100 元的蝴蝶，让我们重新看了看硬件行业,http://www.geekpark.net/news/375230,,,"<div><section><section style=""margin-top: 0; margin-bottom: 0; margin-left: 8px; margin-right: 8px;""></section><section style=""text-align: center; margin-left: 8px; margin-right: 8px;""><img alt="""" src=""https://imgslim.geekpark.net/uploads/image/file/29/92/2992427ea8c4f3d7c90f866d55d153ca.jpg"" style=""width: 100%;"" /></section><section><span><span>硬件越来越像机器人，做它的人却不像工程师了。</span></span></section><section style=""margin: 48px 0; padding: 0; margin-left: 8px; margin-right: 8px;""><p style=""text-align: left; margin-left: 8px; margin-right: 8px; margin: 0;""><strong style=""font-weight: bold; line-height: 1.5; color: rgb(55, 84, 116); text-align: left;""><span>作者｜Li Yuan</span></strong></p><p style=""text-align: left; margin-left: 8px; margin-right: 8px; margin: 0;""><strong style=""font-weight: bold; line-height: 1.5; color: rgb(55, 84, 116); text-align: left;""><span>编辑｜郑玄</span></strong></p></section><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>没有螺旋桨的嗡鸣，也没有任何绳索牵引，一只扑翼仿生蝴蝶就这样扇着轻薄的翅膀，晃晃悠悠飞进了会场半空。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>这是地瓜机器人 DDC 2026 首届黑客松的决赛现场——近 3000 人报名，筛出 124 位选手在会场里限时 48 小时把想法落到硬件真机上，最终只有 10 组能站上这个舞台。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>就在蝴蝶腾空的那一刻，全场几乎所有人的视线都被钉在了半空里。平时看惯了硬核项目的评委席全员爆灯：科沃斯 CEO 钱程直言，自己平时不太认可机器人玩具，但这一只很想买给女儿；线性资本创始合伙人王淮干脆直接摸出手机，给台上选手发私信催着下单。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>更有趣的反差在台上——这只蝴蝶的研发主创，是一位来自山东小县城的初一女孩。她此前花了一年多自己打磨出这只定价 1100 元的仿生蝴蝶，这次带着它来黑客松，又在 48 小时里和搭档一起跑通了多机集群控制算法。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>今年是我连续第三年来逛地瓜的活动，但像今年这样站在场边看得移不开眼、打心底觉得有意思，还是头一回。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>脱胎于地平线",rss
+"Thu, 10 Dec 2026 15:23:19 +0800",极客公园,新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」,http://www.geekpark.net/news/375204,,,"<p style=""text-align: left;""><span style=""font-weight: bold; color: #9ebbfe;"">作者｜Moonshot</span></p>
+<p style=""text-align: left;""><span style=""font-weight: bold; color: #9ebbfe;"">编辑｜郑玄</span></p>
+<p style=""text-align: left;"">现在，生成一段 15 秒的 AI 视频，最低只要 1 元多。</p>
+<p style=""text-align: left;"">12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。</p>
+<p style=""text-align: left;""></p>
+<p style=""text-align: left;"">作为新一代旗舰视频模型，HappyWan 将单次原生视频生成的时长拉到了 45 秒，支持最高 1080P 的画面输出，以及多达 70 个多模态参考素材。Prime 版本则在此基础上进一步提升了生成速度。</p>
+<p style=""text-align: left;"">而赶在新一代视频模型上线的节点，TapNow 也推出了 CreativeOS 2.0，升级了 Agent 创作画布，并带来了 Cinemap 世界引擎和 Monta 后期引擎，覆盖从前期筹备、搭景、拍摄，到剪辑、视觉包装和调色的影视制作流程。</p>
+<p style=""text-align: left;"">这次体验，我在 TapNow 里手搓了一个自己的「西部世界」。我可以在这个世界里搭建建筑、创造人物，给每个人编写人生故事，安排他们之间发生的冲突，甚至像导演一样架设摄影机、设计镜头。</p>
+<p style=""text-align: left;"">而这一切，靠的竟然是让 AI 写代码。</p>
+<p style=""text-align: left;"">让 AI 做视频，除了直接调用视频生成模型，还有一种办法：Code2Video（代码生成视频）。</p>
+<p style=""text-align: left;"">比如做一段动画，文字在第几秒出现、图片沿着什么轨迹运动，都可以通过代码实现。想让文字提前一秒出现，改个参数就行，不用重新设计整个画面。</p>
+<p style=""text-align: left;"">这就是 Code2Video（代码生成视频）。随着 Coding Agent 的成熟，创作者只需要告诉 AI 自己想做什么，写代码、运行代码的工作都可以交给 Agent。</p>
+<p style=""text-align: center;""><img height=""644"" src=""https://imgslim.geekpark.net/uploads/image/file/a3/b9/a3b94887f93819153bfee0cb94cf39d7.png"" /></p>
+<p style=""text-align: left;"">这套技术路线刚好可以和 HappyWan 打配合。创作者可以先在 Cinemap 的三维白模世界里排好一整场戏，再由 TapNow 的 Agent 根据拍摄需求，智能调用人物、场景、预演视频等参考素材，交给 HappyWan 生成具有真实质感的影像。</p>
+<p style=""text-align: left;"">相比反复调用视频生成模型来调整拍摄方案，这种方式可以大幅降低前期的试错成本。而 HappyWan 此次在生成价格上的突破，又进一步降低了 AI 影视制作的成本。</p>
+<p style=""text-align: left;"">作为一个有影视知识和剪辑经验，但并不资深的 AIGC 创作者，我很好奇，当视频模型越来越强、制作成本越来越低，我能不能用自己熟悉的影视制作思维，指挥 AI 拍一部电影？</p>
+<p style=""text-align: left;"">&nbsp;</p>
+<h1 style=""text-align: center;""><span style=""font-weight: bold; font-style: italic; color: #9ebbfe;"">01</span></h1>
+<p style=""text-align: center;""><spa",rss
+"Thu, 10 Dec 2026 08:16:35 +0800",极客公园,英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道,http://www.geekpark.net/news/375151,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/4c/a4/4ca44150b3c8e68276b8755cf63ffaf9.png"" /></p>
+<h2>英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金</h2>
+<p>12 月 10 日，英伟达提交的一份文件中宣布，黄仁勋的年度基本工资将降至 1 美元，并且在 2028 财年结束前，不再领取任何额外的现金激励或股权奖励。</p>
+<p>在之前的三个财年里，黄仁勋每年的总薪酬都超过 3,400 万美元（现汇率约合 2.27 亿元人民币）。</p>
+<p>在周三的文件中，英伟达还透露，将向克雷斯发放 25 万美元（现汇率约合 167.1 万元人民币）的现金津贴，以及目标价值为 2,000 万美元（现汇率约合 1.34 亿元人民币）的限制性股票单位（分两年归属）。文件表示，这笔奖励是「为了表彰克雷斯在担任公司临时 CEO 期间承担的重大额外责任」。</p>
+<p>虽然从绝对金额来看，黄仁勋的降薪幅度很大，但这只占他财富的一小部分。根据彭博亿万富翁指数，截至周三收盘，他的身家高达 1,112 亿美元（现汇率约合 7,433.61 亿元人民币），其中 97% 都是英伟达的股票。（来源：IT 之家）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/ed/a6/eda65cec02dedaa9c917cc828cebd513.png"" /></p>
+<h2>阿里巴巴成立企业 AI 事业部 整合千问办公、钉钉、Qoder、瓴羊团队</h2>
+<p>12 月 9 日，阿里巴巴在 ATH 内组建企业 AI 事业部，英文名称为 Enterprise AI。该事业部将千问办公、钉钉、Qoder、瓴羊等团队，以及它们负责的企业级软件产品纳入统一业务框架。</p>
+<p>在管理安排上，陈宇森负责整体业务统筹，丁宇和朋新宇均向其汇报。丁宇分管千问办公与 Qoder 的产品及研发，并在技术条线向集团 CTO 吴泽明汇报；朋新宇在原有职责之外，负责组建企业 AI 事业部新的技术服务团队。</p>
+<p>据了解，千问办公此前主攻企业办公 Agent，Qoder 侧重 AI 编程产品，瓴羊则聚焦企业数据智能。几个团队原本各有业务重心。</p>
+<p>调整完成后，该事业部的业务范围覆盖企业办公 Agent、AI 编程、企业数据智能以及企业级软件产品。（来源：ITBEAR ）</p>
+<p>&nbsp;</p>
+<h2>OpenAI 为 ChatGPT 增加暴力风险干预机制，可终止对话并暂停账户</h2>
+<p>12 月 10 日，OpenAI 宣布与公共安全机构 Moonshot 合作，在 ChatGPT 中逐步上线新的干预机制。当用户持续表现出对暴力行为的异常关注时，系统可能先在对话中发出警告；若对他人安全的担忧加重，则可能终止对话。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/a2/f8/a2f8817db7788088d4972ae069f7b9ea.png"" /></p>
+<p>相关情况在多次对话中持续出现时，账户还可能被暂停使用 24 小时。OpenAI 强调，讨论暴力新闻本身不会触发终止对话，并表示目前仍在评估这套机制的效果。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h2>AI 数学能力太强，Anthropic 全面封禁 Claude 破解主流密码</h2>
+<p>12 月 9 日，人工智能在数学研究领域的快速进步，已成为密码学界不容忽视的新变量。Anthropic 宣布加强 Claude 的网络安全防护，明确禁止用户将 Claude 用于两类行为：开发破解现实世界广泛部署的密码学的新方法或改进方法，求解此类密码学安全性所依赖的底层数学问题。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/d6/1e/d61e0da01c9f0625f706fce488cd17d5.png"" /></p>
+<p>此前 12 月 5 日，Anthropic 联合 OpenAI 发布声明，称双方在测试尚未发布的 AI 模型时，发现部分互",rss
+"Wed, 09 Dec 2026 21:25:51 +0800",极客公园,17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光,http://www.geekpark.net/news/375149,,,"<p>12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」（GEEKPARK Innovation Festival，以下简称「IF」），在北京 798艺术区成功举办。<br /><br /></p>
+<p>今年是 IF 的第 17 年，主题为「Revaluation 价值，另有答案」。过去四年，全球有 20 亿人开始使用 AI，但价值创造的扩散并没有同步发生。经验、技能与产品的定价正被 AI 重新改写。<br /><br /></p>
+<p>IF 已经连续举办 17 年，这个舞台不仅见证了特斯拉创始人马斯克、谷歌董事长施密特、苹果联合创始人沃兹尼亚克、Uber 创始人卡拉尼克等全球传奇极客的亮相，还记录了雷军、张一鸣、王兴、黄峥、宇树王兴兴等中国杰出创新者的最初起点和高光时刻。<br /><br /></p>
+<p>如今，极客公园已经成为由内容社区，与早期投资共同构成的创业者生态平台。<br /><br /></p>
+<p>本次大会汇聚四十余位全球创新者，通过主舞台演讲、5 场「小场深谈」及极客市集等多元形式，探讨技术趋势、产品创新与人类未来，现场同步发布「2026 年度极客最爱好物」、「InnoForce 50」年度创新力量。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/81/c8/81c856f852c29edb3a1a9d3d975a1830.jpeg"" /></p>
+<p><span style=""font-size: 14px;"">极客公园创始人 &amp; &nbsp;CEO 张鹏在 IF 2027 开场演讲<br /></span></p>
+<p>极客公园创始人 &amp; &nbsp;CEO 张鹏在开场演讲中，把今年的变化总结为一次「方向反转」：「AI 领域现在拿到最大价值的公司，不是 AI for Everything（用 AI 改造一切），本质上是 Everything for AI（为 AI 重做一切），是围绕着 AI 产生价值。」<br /><br /></p>
+<p>IF 2027 主舞台围绕「『非共识』追问」「跑赢时代」「未来 500 天」「新产品，超体验」四个半场展开，从底层模型一路聊到可以上手的硬件，重估技术、产业与人的位置。<br /><br /></p>
+<h2><strong>「非共识」追问：在还没有答案的地方<br /><br /></strong></h2>
+<p>第一天上午从一场硅谷连线开始。NeoCognition CEO、俄亥俄州立大学副教授、斯隆研究奖得主苏煜与美国工程元院士、源码资本投资合伙人张宏江讨论了 AI 开始「自己学习、自己改进」之后的边界。苏煜认为，自进化的瓶颈不在算力，而在评测与现实世界的反馈速度：「世界的信息量几乎是无限的，不可能用一套静态、有限的模型参数将其完整捕捉。一旦 RSI 系统开始跟现实世界接触，它就会被现实世界的时间流速同化。」<br /><br /></p>
+<p>张宏江则坚持对模型能力的乐观。在他看来，基座模型的边界仍在快速外扩：「基础模型的能力越强，能覆盖的范围就越广，更强的模型，会把更多的能力吸收进来。」<br /><br /></p>
+<p>影石 Insta360 创始人刘靖康与影视飓风创始人 &nbsp;Tim 讨论了 AI 时代「记录」这件事的变化。影石给出的答案是让设备先理解现场：「人们在出去玩时花了太多时间专注于拍摄，用 AI 让拍摄设备理解当下在发生什么，享受当下跟记录美好就不会冲突了。」</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/9a/ab/9aaba0ceeec5ae77db638ca7930e9bd5.jpeg"" /></p>
+<p><span style=""font-size: 14px;"">影石 Insta360 创始人刘靖康在 IF 2027 现场</span></p>
+<p>Tim 判断，工具本身正在贬值：「现在做一款工具很容易失败，因为用 AI 做工具太容易了，该做的应该是做情绪和体验。」<br /><br /></p>
+<p>太空绽放投资人翟光龙把「太空算力」这个听上去遥远的话题，放回了共识形成的规律里：「元素周期表刚出来时，人们还不知道它是否完全正确；150 多年过去，留下的空格已被逐一填满。也许，这才是看待太空算力最好的方式：因为相信，所以看见。」</p>
+<p style=""text-align: cen",rss
+"Wed, 09 Dec 2026 18:22:40 +0800",极客公园,决战 384 天：阿里与荣耀战略合作始末,http://www.geekpark.net/news/375142,,,"<p>&nbsp;</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/99/c3/99c38fbded02953f6245f5e4f5194614.jpg"" /></p>
+<p>荣耀 Magic9 产品图｜图片来源：荣耀</p>
+<p>2026 年 4 月 30 日，阿里和荣耀联合项目组开了一次会。</p>
+<p>当时离 Magic9 发布只剩五个月，测试结果不甚理想，项目组还加了一个目标：先在 Robot Phone 上推出一版。</p>
+<p>后来回顾这段历程，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光说，他最关心的就是时间表，里程碑能否达成。</p>
+<h1>从接模型到共建解决方案</h1>
+<p>2025 年 2 月底，Qwen 等模型接入荣耀 YOYO。3 月，荣耀发布阿尔法战略，宣布从智能手机制造商转向 AI 终端生态公司。7 月，Magic V5 又接入高德、飞猪两个 Agent。阿里云负责荣耀合作的舟瀚认为，这仍主要是服务分发，用户意图怎样理解、拆解和执行，还没有解决。</p>
+<p>为了把合作推向更深的阶段，9 月 9 日，荣耀与阿里签署战略合作协议。双方 CEO 亲自出席。</p>
+<p>据刘伟光回忆，双方达成一致，联合打造面向下一代 AI 手机的垂域模型矩阵和解决方案。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/7f/63/7f639a0737a71d743e34a93d23f5f186.jpg"" /></p>
+<p>李健与吴泳铭在签约现场｜图片来源：荣耀</p>
+<p>阿里云智能集团公共云事业部南区解决方案总经理陈立伟说，这个目标超出了以往的合作方式。</p>
+<p>但要做成什么样的手机，双方并没有一开始就想清楚。刘伟光坦言，当时也看不清最终产品的样子，只是相信手机会 AI 化，而且在一段时间内，它仍是重要的终端载体。</p>
+<p>此后双方团队紧锣密鼓地讨论下一代 AI 手机的技术路线。双方最终选择优先逐一对接应用和工具的接口，GUI 兜底，并与服务提供方协商。</p>
+<p>合作边界也最终确定。刘伟光说，这也真正体现了战略合作的特殊之处。</p>
+<p>模型要处理的也不只是屏幕上的点击。舟瀚说，项目里前后用了七八个模型，包括端侧、GUI 模型，以及负责复杂任务的云端 397B 模型。组合使用，是为了兼顾效果、功耗、发热和推理成本。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/fd/2f/fd2f897a45ed763cf55e5ad7af40b4d6.jpg"" /></p>
+<p>荣耀公布的模型与智能体框架｜图片来源：荣耀</p>
+<p>2026 年 2 月，OpenClaw，也就是「龙虾」走红，在各行各业引起强烈反响。一线团队开始怀疑方向和能力，效率也低了。</p>
+<p>2026 年春节后，在刘伟光与荣耀负责该项目的高管共同推动下，项目组坚定了最初的目标和技术路线。</p>
+<h1>两家公司，同一个团队</h1>
+<p>但目标对齐后，技术问题还得逐个解决。到了 4 月，首批模型测试仍不理想。</p>
+<p>于是就有了 4 月 30 日的讨论会。在会上，双方当场解决了核心问题。项目组的月会、周会和日会制度也开始步入正轨。更大的调整在评测。此前的「考卷」偏重模型本身，到了真机上，问题可能出在任何一环。舟瀚用搭积木打比方：各组分头做规划、GUI、端侧等模块，设计上能拼成一座大厦，实际拼起来却会冒出意外。</p>
+<p>双方一起翻全链路日志，判断该重新训练模型，还是只改一个工具定义。约三四十人投入评测集建设，用接近真实用户的任务出题。负责理解意图、规划步骤的模型尤其难调。</p>
+<p>6 月，荣耀内部面向员工的第二批大规模测试，效果回正。7 月世界人工智能大会，Robot Phone 已让观众现场上手。</p>
+<p>9 月 22 日，阿里发布 Qwen Intelligence。6 天后，Magic9 系列发布。据介绍，它是搭载这套方案的首批正式机型。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/40/85/4085bd8d15df2f4c",rss
+"Wed, 09 Dec 2026 22:19:32 +0000",TechCrunch AI,"AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/,,,"Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",rss
+"Wed, 09 Dec 2026 21:17:22 +0000",TechCrunch AI,World Mechanics launches with $30 million to peer inside the AI that powers robots,https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/,,,A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.,rss
+"Wed, 09 Dec 2026 12:00:00 +0000",TechCrunch AI,Reflection Robotics’ new model aims to one-shot electronics manufacturing,https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/,,,"It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]",rss
