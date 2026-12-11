@@ -7881,3 +7881,77 @@
 "Wed, 09 Dec 2026 22:19:32 +0000",TechCrunch AI,"AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/,,,"Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",rss
 "Wed, 09 Dec 2026 21:17:22 +0000",TechCrunch AI,World Mechanics launches with $30 million to peer inside the AI that powers robots,https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/,,,A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.,rss
 "Wed, 09 Dec 2026 12:00:00 +0000",TechCrunch AI,Reflection Robotics’ new model aims to one-shot electronics manufacturing,https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/,,,"It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]",rss
+"Fri, 11 Dec 2026 07:04:33 +0000",艾邦机器人,埃禾森智能宣布完成数千万元天使+轮融资，祥峰投资领投,https://www.aibangbots.com/a/15286,,,前华为人机交互实验室主任工程师创立。,rss
+"Fri, 11 Dec 2026 03:59:36 +0000",艾邦机器人,EMF+IMU成数据采集手套姿态识别技术趋势,https://www.aibangbots.com/a/15268,,,随着具身智能对高质量人手操作数据的需求不断提升，数据采集手套逐渐成为连接人类操作与机器人学习的重要设备。,rss
+"Fri, 11 Dec 2026 03:55:00 +0000",艾邦机器人,特斯拉Optimus Gen 3灵巧手曝光，两项专利揭示手指传动与关节设计,https://www.aibangbots.com/a/15255,,,特斯拉英国官方账号预热展示 Optimus Gen 3 新款灵巧手，手指可独立弯曲、精确捏合，表面覆盖软质织物,rss
+"Fri, 11 Dec 2026 03:45:55 +0000",艾邦机器人,机器人无本体数采方案、触觉手套持续热门,https://www.aibangbots.com/a/15224,,,14家具身数采企业及产品盘点,rss
+"Fri, 11 Dec 2026 03:39:58 +0000",艾邦机器人,拆解智元机器人「三智一体」AI内核：人形竞赛的下半场，拼的是大模型,https://www.aibangbots.com/a/15200,,,硬件本体定义了机器人的物理边界，而大模型体系则决定了它的智能上限,rss
+"Fri, 11 Dec 2026 03:35:43 +0000",艾邦机器人,从数据采集到大模型：机器人大脑进阶分析,https://www.aibangbots.com/a/15199,,,机器人大脑的演进，本质是控制范式从“人工编写规则”向“数据驱动智能”的跃迁过程。,rss
+"Fri, 11 Dec 2026 01:18:55 +0000",艾邦机器人,机器人结构件特点与设计介绍,https://www.aibangbots.com/a/15183,,,借公开资料给大家介绍一款人形机器人结构件，主要特点如下： 1，机器人结构设计复杂度高：机器人结构件多，复 [&#8230;],rss
+"Thu, 10 Dec 2026 03:56:41 +0000",量子位,考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一,https://www.qbitai.com/2026/12/516244.html,,,都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.,rss
+"Fri, 11 Dec 2026 19:44:46 +0800",极客公园,杨慧：AI 的下一次提速，可能来自量子计算,http://www.geekpark.net/news/375287,,,"<div>
+<div class=""ace-line ace-line old-record-id-doxcnC4X1HAvDhWUv5yQV2Ppv0c""><strong>作者｜汤一涛</strong></div>
+<div class=""ace-line ace-line old-record-id-doxcnfFVNc7seLXPePkvlTuXNte""><strong>编辑｜靖宇</strong></div>
+</div>
+<p>过去一年，大模型正在给机器人装上「大脑」。谷歌 DeepMind 今年 7 月发布的 Gemini Robotics 2，已经能控制人形机器人的五指灵巧手打结、封密封袋；Physical Intelligence 在 4 月发布的 &pi;0.7，能在没见过的环境里听懂指令、完成多步骤任务。机器人开始从只会重复单一任务，向应对陌生场景迈进。</p>
+<p>但机器人越能干、任务越长，它面对的选择也在指数级增长。</p>
+<p>机器人把一个东西从左手递到右手，背后就是一棵不断分叉的决策树；一个能从头到尾完成复杂项目的 AI，需要做的决策更是浩如烟海。与此同时，能让模型变聪明的高质量新信息越来越难得，算力却越来越贵。</p>
+<p>数耀量生创始人杨慧，在极客公园创新大会 2027 现场给出的答案是<strong>Quantum for AI：用量子和经典混合计算的方式，把 AI 训练里最吃算力的采样环节交给量子计算机</strong>。</p>
+<p>按她的说法，在一个 10B 以下的 VLA 模型上，原本需要 8 张 H800 训练 30 小时才能达到 98.3% 的成功率；改用混合集群之后，其中经典计算节点部分只用一张 RTX PRO 6000，同样 30 小时就达到了 98.6%。</p>
+<p>走这条路的并不只有一家公司。2026 年下半年，包括英伟达、Google 这样的大厂，和众多新兴创业团队都加入到了量子-经典混合的计算方向的探索。杨慧判断：未来 500 天，量子计算会像 API 一样，被每个训练模型的团队随手调用。</p>
+<p><strong>以下为演讲实录，经极客公园整理：</strong></p>
+<h1 style=""text-align: center;""><strong><em>01</em></strong></h1>
+<p style=""text-align: center;""><strong>从左手递到右手，</strong></p>
+<p style=""text-align: center;""><strong>是 AI 面对的决策难题</strong></p>
+<p>大家好，我是数耀量生的创始人杨慧。今天我带来的分享主题听上去非常大：AI 的未来为什么是量子计算。</p>
+<p>但今天我们从一件特别小的事情说起。这件事大家每天都在重复做很多很多遍，多到根本不用脑子思考&mdash;&mdash;<strong>把一个东西从左手递到右手</strong>。</p>
+<p>但对于机器人，或者一个执行任务的 AI 来说，把一个东西从左手递到右手，是一系列复杂的决定，需要在每个环节都做好。比如左边的机械臂在合适的时间把东西拿到合适的空间位置上，同时机器人还要适时地放手，否则它的左右手就会较劲。另一只机械臂把东西拿过去之后，也要把它放到合适的位置上。放下的过程不能太快，也不能太慢，否则物体有可能会受损。</p>
+<p>这一系列动作有很多选择，有时候是路径的选择，有时候是动作方向或快慢的选择。这是一棵决策树，任务越复杂，这棵树会长得越来越大。如果每个决策节点上只有两个选择，也就是二叉决策树，几步之后，它的决策空间就已经变得非常大了，最后一排是密密麻麻的点。</p>
+<p>如果这个任务更长呢？比如现在的 AI 能够像人一样，从最开始意识到你要做什么，到把一个复杂的项目工程的每一个步骤都安排好，再把它们汇聚到一起，最后还能帮你审核、到最终推出产品。这样一来，它需要决策的点可能是浩如烟海的。</p>
+<p>我们再看一下，AI 的进步是怎么来的？</p>
+<p>AI 是在每一次决策中生成候选的选择，然后放到整个系统里检验和评价，系统会给它一些反馈：这里可能有人的干预，可能有专家的标记，也可能有一些 AI 模型辅助标记。得到反馈之后，它再反过来更新模型，开始下一轮尝试。<strong>如果每一轮得到的 新 信息非常有限，AI 就很难变得更聪明。</strong></p>
+<p>在现在的 AI 发展阶段，我们能够获得的高质量的、且它之前不知道的信息已经越来越少了。</p>
+<p>第二，要在浩如烟海的选择里，挑出最适合它、信息增量最大、最能让它变聪明的那些选择，需要的算力也特别多。</p>",rss
+"Fri, 11 Dec 2026 08:21:26 +0800",极客公园,小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起,http://www.geekpark.net/news/375238,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/36/7e/367e32d61a2dff7703fb368d49e21646.png"" /></p>
+<h2>Anthropic 首席执行官达里奥&middot;阿莫代伊当选《时代》2026 年度人物</h2>
+<p>12 月 10 日，《时代》杂志公布 2026 年度人物，Anthropic 联合创始人兼首席执行官达里奥&middot;阿莫代伊当选。杂志认为，阿莫代伊及其领导的 Anthropic 已成为全球人工智能竞赛中的关键力量，其技术发展和安全决策将对 AI 行业乃至社会产生重要影响。</p>
+<p>阿莫代伊曾在百度从事 AI 研究，后加入 OpenAI 并参与推动大语言模型研发及安全研究。2019 年，他与其他研究人员离开 OpenAI，于 2021 年创立 Anthropic，最初将 AI 安全研究作为核心方向。该公司此后推出 Claude 系列模型，并凭借编程、科研等领域的能力快速发展，成为 AI 行业的重要竞争者。（来源：界面）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/07/98/07982d6c52a6d9dbc84c2bd2042b59fe.png"" /></p>
+<h2>黄仁勋：NVIDIA 将保留 AI 云系统所有权以遏制芯片走私</h2>
+<p>英伟达首席执行官黄仁勋表示，面对外界对芯片走私问题的担忧，公司将采取一项新的合规政策。根据他为美国众议院情报委员会闭门听证会准备的发言稿，英伟达将对自己提供给区域性云服务商的计算机系统保留所有权</p>
+<p>黄仁勋在发言稿中称，如果这一模式早已实施，就能化解外界针对 Megaspeed 提出的芯片转移疑虑，因为云服务商无法转售并不属于自身的系统。按照新框架，英伟达将能够掌握每一套系统的位置以及实际使用者，并将定期对设备进行实地检查。</p>
+<p>根据新安排，面向区域性云服务商，英伟达将采用端到端的合规业务模式，提供完整的集成计算机系统，并在系统的整个使用寿命内保留所有权。该框架还包括定期实地检查和部署英伟达 Fleet Intelligence 技术，以核实 GPU 的身份和位置。云服务商必须向英伟达披露最终用户，并在提供访问权限前取得美国商务部所需的许可证。英伟达的情报团队还将与美国政府分享相关情报，以帮助发现未经授权的最终用途。（来源：cnbeta）</p>
+<h2>24 小时为你在线打工：Anthropic 开放主动式 AI 智能体 Claude Duet</h2>
+<p>Anthropic 12 月 11 日在 X 平台发布推文，<strong>宣布主动式 AI 工作智能体 Claude Duet 结束研究预览，并取消等候名单，面向全球 150 多个国家和地区开放。</strong></p>
+<p>Claude Pro、Max、Ultra 及 Team 订阅用户无需额外付费，可直接使用；而企业版仍通过销售团队进行私测，欧洲经济区、英国和瑞士暂未开放。</p>
+<p>与被动应答的聊天机器人不同，Duet 以独立应用形式登陆 iOS、Android、Mac 及网页端，会主动检查用户连接的邮箱、日历和 Slack 等工作工具，识别待办事项并直接推进任务。</p>
+<p>它默认搭载 Claude Opus 5.5，在云端拥有独立电脑和浏览器，即使用户关闭设备也能持续工作，可制作简报、仪表盘、财务预测和网页原型，并能联动 Claude Code。</p>
+<p>Duet 每天早晨会推送包含优先事项、夜间进展和会议准备的简报；白天则跨频道捕捉紧急信息，起草回复或更新文档。（来源：网易）</p>
+<h2>OpenAI 砸重金扩充 IPO 筹备团队，有关岗位最高可获 32.5 万美元基本薪酬</h2>
+<p>据《商业内幕》12 月 11 日凌晨报道，OpenAI 开始扩充 IPO 筹备团队，为预计明年启动的上市计划铺路。</p>
+<p>当地时间 9 日，OpenAI 在招聘页面发布了两个投资者关系岗位，分别负责个人投资者关系，以及机构投资者和华尔街其他人士的沟通工作。</p>
+<p>新招聘人员上岗后将立即投入高压的 IPO 筹备工作。OpenAI 计划于 2027 年上市，且必须在竞争对手实力强劲、现金消耗巨大的情况下，说服投资者认可公司的财务实力。</p>
+<p>两个岗位的基本薪酬最高均为 32.5 万美元，另有股权激励。</p>
+<p>迄今为",rss
+"Thu, 10 Dec 2026 20:18:31 +0800",极客公园,70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」,http://www.geekpark.net/news/375233,,,"<div>
+<div class=""ace-line ace-line old-record-id-doxcnoDjKbnGxVYndYIVXbPCVOf""><strong>作者｜Wildcard</strong></div>
+<div class=""ace-line ace-line old-record-id-doxcno0piDGX86Ye8SW82amg7Re""><strong>编辑｜靖宇</strong></div>
+</div>
+<p>为验证一家刚拿到天价融资的初创公司到底有什么壁垒，我在终端里花五分钱跑了一次接口请求。</p>
+<p>输入一长串自然语言，让它去找「独立工程师分析传统关键词搜索，为何对 AI Agent 和 RAG 失效的博客」。1.83 秒后，屏幕跳出 5 条 JSON 格式的结果。<strong>里面没有一条 SEO 营销聚合页</strong>，直接捞出了 2026 年的几篇 arXiv 最新检索论文，以及独立工程师 Sara Zan 探讨 grep 与向量数据库优劣的技术长文。</p>
+<p>提供这个接口的公司叫 Exa。</p>
+<p>就在当地时间 12 月 9 日，这家连 C 端网页搜索首页都主动砍掉的 AI 搜索基础设施公司，<strong>宣布完成 5 亿美元 D 轮融资，投后估值直接飙到了 70 亿美元</strong>。</p>
+<p>把时间轴拉长一点，更能看出硅谷资本对它的狂热。2024 年 7 月 A 轮融资时，它只拿了 Lightspeed 领投的 1700 万美元；2025 年 9 月 Benchmark 领投 B 轮，估值到 7 亿美元；今年 5 月 a16z 领投 C 轮 2.5 亿美元，估值 22 亿美元。<strong>短短 7 个月估值翻了三倍多，15 个月翻了整整 10 倍</strong>。</p>
+<p>领投这次 D 轮的 Menlo Ventures 合伙人 Matt Murphy，是个极具象征意义的人物。1999 年他在凯鹏华盈（Kleiner Perkins）开启职业生涯，那正是这家老牌风投押注 Google 的年份，他一路旁听 Google 董事会直到公司上市。</p>
+<p>二十七年后，这位亲历过传统搜索帝国崛起的投资人，把重注押在了一家彻底背叛 Google 商业逻辑的公司身上。</p>
+<p><strong>互联网的默认检索受众， 正在从人类切换成 Agent，搜索这门生意的底层 正在变化，Exa 正好踩中了这个重要节点。</strong></p>
+<h1 style=""text-align: center;""><strong><em>01</em></strong></h1>
+<p style=""text-align: center;""><strong>砍掉搜索框，专注 Agent</strong></p>
+<p>故事的起点充满阴差阳错的戏剧感。</p>
+<p>2021 年，曾做过 SpaceX 实习生的 Will Bryk 与哈佛室友 Jeff Wang 创立了 Exa 的前身 Metaphor。那会儿比 ChatGPT 诞生还早一年。两人受 GPT-3「下一个词预测」的启发，<strong>想做「下一个链接预测」，用神经嵌入模型按语义去理解网页，替代传统的关键词匹配和 PageRank</strong>。</p>
+<p>2022 年底，他们信心满满地推出了面向普通用户的语义搜索引擎。结果产品上线仅仅两周，OpenAI 发布了 ChatGPT。人类的注意力瞬间被生成式对话吸走，新搜索首页门可罗雀。等到去融 A 轮时，几乎所有风投机构都觉得「给 AI Agent 做搜索引擎」的想法太荒诞，挨个拒绝了他们。在投资人当时的认知里，这根本讲不通。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/02/18/0218d80babe3e06a50c7b47d6974b12b.png"" /></p>
+<p>Exa 联合创始人 Jeff Wang（左）与 Will Bryk（右）｜图片来源：TechCrunch</p>
+<p>转机出现在后台日志里。两位创始人很快发现，虽然没人来用网页前端，涌进来调用后端接口的却几乎全是 AI 开发者。大模型急需实时、干净的联网数据来消除幻觉，而市面上现成的方案极其糟糕。Google 的官方 API 昂贵且严格限流，返回的结果里还充斥着大量为了讨好广告算法而炮制的 SEO 垃圾。</p>
+<p><strong>团队果断砍掉 C 端搜索框，改名 Exa，全面转向「第一个专为 AI 使用而打",rss
+"Thu, 10 Dec 2026 15:20:13 +0000",TechCrunch AI,Sunflower’s AI email app is designed to make your inbox a calmer place,https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/,,,"With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",rss
