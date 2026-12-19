@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
-  "collected": 36,
-  "deduped": 36,
+  "date": "2026-12-19",
+  "collected": 34,
+  "deduped": 34,
   "tagged": 0,
   "report": {
     "sources": [
@@ -15,7 +15,7 @@
       },
       {
         "name": "量子位",
-        "count": 4
+        "count": 2
       }
     ],
     "errors": []
