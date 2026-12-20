@@ -1,21 +1,17 @@
 {
-  "date": "2026-12-19",
-  "collected": 34,
-  "deduped": 34,
+  "date": "2026-12-20",
+  "collected": 26,
+  "deduped": 26,
   "tagged": 0,
   "report": {
     "sources": [
-      {
-        "name": "艾邦机器人",
-        "count": 7
-      },
       {
         "name": "IEEE Spectrum Robotics",
         "count": 25
       },
       {
         "name": "量子位",
-        "count": 2
+        "count": 1
       }
     ],
     "errors": []
