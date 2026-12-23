@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "collected": 36,
   "deduped": 36,
   "tagged": 0,
@@ -7,7 +7,7 @@
     "sources": [
       {
         "name": "艾邦机器人",
-        "count": 7
+        "count": 9
       },
       {
         "name": "IEEE Spectrum Robotics",
@@ -15,7 +15,7 @@
       },
       {
         "name": "量子位",
-        "count": 3
+        "count": 1
       },
       {
         "name": "TechCrunch AI",
