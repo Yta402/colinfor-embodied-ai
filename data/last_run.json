@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-24",
-  "collected": 38,
-  "deduped": 38,
+  "date": "2026-12-25",
+  "collected": 36,
+  "deduped": 36,
   "tagged": 0,
   "report": {
     "sources": [
@@ -14,16 +14,8 @@
         "count": 26
       },
       {
-        "name": "InfoQ 机器人",
-        "count": 2
-      },
-      {
         "name": "量子位",
-        "count": 1
-      },
-      {
-        "name": "TechCrunch AI",
-        "count": 1
+        "count": 2
       }
     ],
     "errors": []
