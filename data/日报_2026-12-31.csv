@@ -1,0 +1,526 @@
+﻿日期,账号,标题,链接,摘要,标签,正文,来源
+"Wed, 30 Dec 2026 07:16:44 +0000",艾邦机器人,小米发布 Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型,https://www.aibangbots.com/a/15546,,,今天，我们正式发布小米新一代通用机器人基座模型 Xiaomi-Robotics-2。 Xiaomi-Robot [&#8230;],rss
+"Wed, 30 Dec 2026 17:12:55 GMT",InfoQ 机器人,一个 OPC 的难题，能变成另一个 OPC 的订单吗？,https://www.infoq.cn/article/ulRPAFKOSfM4DKxl4r3y?utm_source=rss&utm_medium=article,,,"<div align=""right""><a href=""https://www.infoq.cn/article/ulRPAFKOSfM4DKxl4r3y?utm_source=rss&amp;utm_medium=article"">点击查看原文></a></div>",rss
+"Wed, 30 Dec 2026 10:13:28 +0000",量子位,元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂,https://www.qbitai.com/2026/12/520116.html,,,12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式,rss
+"Wed, 30 Dec 2026 08:09:17 +0000",量子位,高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%,https://www.qbitai.com/2026/12/520106.html,,,近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0,rss
+"Thu, 31 Dec 2026 08:49:46 +0800",极客公园,传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍,http://www.geekpark.net/news/376183,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/32/24/3224f04cf2c5b344b1168093e44c7772.png"" /></p>
+<h2>Grok「蒸馏」Claude 引争议，马斯克炮轰《纽约时报》</h2>
+<p>12 月 31 日，《纽约时报》报道称，SpaceX 工程师曾使用 Anthropic 的模型训练 Grok。马斯克随后在 X 上抨击该报，称近期是他下令暂停 SpaceX 和特斯拉使用 Anthropic 的服务，起因是双方对经过 AI 工具处理的数据如何使用存在分歧。</p>
+<p>《纽约时报》援引知情人士称，SpaceX 团队原计划收集 100 万个由 Claude 分步骤完成编程任务的样例，用来训练 Grok 的编程模型，最终在收集约 10 万个后停止。这种利用一个模型的输出来训练另一个模型的做法，通常被称为「蒸馏」。据该报报道，Anthropic 的服务条款禁止这种做法。</p>
+<p>马斯克称，Grok 使用约 130 万亿个词元进行训练，他认为少量由 Claude 生成的编程样例对 Grok 的训练无关紧要。他还表示，企业使用 AI 工具处理工程数据，工具供应商不应因此取得这些数据的所有权。马斯克称，双方很快解决了争议，他在几天内恢复了访问权限，特斯拉上周已与 Anthropic 签署长期使用协议。</p>
+<p>据《纽约时报》报道，今年 1 月，Anthropic 曾切断 SpaceX 对其工具的访问权限。到了 11 月，Anthropic 高管向 SpaceX 交涉后，SpaceX 暂停了员工对 Claude 的访问，特斯拉员工也一度失去权限。几天后，特斯拉和部分 SpaceX 工程师恢复访问，但据该报援引的知情人士称，负责训练 Grok 的人员仍未恢复权限。马斯克的帖文没有提及这批人员的访问权限是否恢复。（来源：凰网科技）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/d8/34/d834838a4e527b46eefcad37a29cfd8d.png"" /></p>
+<h2>谷歌承认旗下两款最强 Gemini 4 AI 模型被盗，曝 FBI 介入调查</h2>
+<p>12 月 30 日消息，据彭博社报道，谷歌披露，一名黑客攻入部署 Gemini 模型的云端测试环境，窃取了模型代码副本。</p>
+<p>越来越多的不法分子盯上 AI 模型开发商，试图攻入内部系统，获取尚未发布的模型。当地时间 29 日，谷歌云首席信息安全官克里斯 &middot; 贝茨发文透露，谷歌近期发现有人试图窃取谷歌及其他开发商的代码。他还提到，有人试图对谷歌的 AI 模型进行蒸馏。</p>
+<p>谷歌在《测试环境数据遭未经授权外传》一文中披露，黑客利用员工登录凭证方面的漏洞攻入系统，获取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本。圣诞假期期间，谷歌发现系统遭入侵，随即阻断了黑客的访问。</p>
+<p>据谷歌介绍，尚未发现黑客篡改 AI 模型或访问客户数据、训练数据的迹象，各项产品和业务运转正常。谷歌正配合执法部门调查入侵事件，追查黑客身份，美国联邦调查局（FBI）也参与了调查。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h2>英伟达开发新一代旗舰大语言模型，参数量约为 2 万亿、2027 年推出</h2>
+<p>英伟达从事预训练研究的科学家 George Grigorev 透露，公司正在开发的新一代旗舰大语言模型 Nemotron 总参数量约为 2 万亿，激活参数量为 1000 亿。这款模型计划于 2027 年晚些时候推出，参数规格与英伟达 12 月 1 日公布的 Nemotron 4 Ultra 一致。</p>
+<p>新旗舰模型采用稀疏混合专家（MoE）架构，旨在提升知识和推理能力，同时控制计算成本。英伟达希望通过开放模型权重来扩大自身的软件生态，进一步巩固硬件优势。</p>
+<p>在 Nemotron 4 系列中，Ultra 的规模最大，运行成本也最高，主要面向高级规划任务。Super 专为 AI 智能体设计，Lightning 则针对需要大批量处理的常规任务做了优化。英伟达已确认，Super 将于 2027 年初率先推出。</p>
+<p>随着英伟达拓展基础模型业务，公司可能与几家大客户展开更直接的竞争。这些客户已经在拓宽芯片供应渠道。谷歌自行设计张量处理单元（TPU",rss
+"Wed, 30 Dec 2026 18:52:16 +0800",极客公园,投降还是重生，2027 年具身行业要回答的 7 个问题,http://www.geekpark.net/news/376172,,,"<div><p><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;""><span><span style=""margin: 0px; padding: 0px;"">具身智能</span><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;"">现在太吵了。</span></span></span></span></span></span></span></span><span style=""margin: 0px; padding: 0px;""></span><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;""><br /></span></span></p><p><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;"">行业里的人各自笃定，声音大的先被听见。最响的那些声音，往往离真实的进展最远。</span></span><span style=""margin: 0px; padding: 0px;""></span><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;""><br /></span></span></p><p><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;"">真正在往前推的人，看的是谁在践行非共识，什么在真的往前走，以及谁心里有一张完整的图，而不是走一步看一步。</span></span><span style=""margin: 0px; padding: 0px;""></span><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;""><br /></span></span></p><p><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;"">这些东西不会上热搜，但它们决定这个行业的下一步。</span></span><span style=""margin: 0px; padding: 0px;""></span><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;""><br /></span></span></p><p><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px; color: rgb(165, 131, 255); font-weight: bold;"">我们一直探寻这些。</span><span style=""margin: 0px; padding: 0px;""><span style=""color: rgb(165, 131, 255); font-weight: bold;"">如果你也是——</span></span></span></span><span style=""margin: 0px; padding: 0px;""></span><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0px;""><br /></span></span></p><p><span style=""margin: 0px; padding: 0px;""><span style=""margin: 0px; padding: 0",rss
+"Wed, 30 Dec 2026 11:24:28 +0800",极客公园,OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放,http://www.geekpark.net/news/376141,,,"<p>头图来源：OpenAI 官网</p>
+<p>在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。</p>
+<p>当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型&mdash;&mdash;GPT-Ada。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/ab/cb/abcb5a5dd5f623a7d37ecb96d89a7fff.png"" /></p>
+<p>OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X</p>
+<p>这个以历史上第一位程序员 Ada Lovelace 命名的模型，定位显著高于 OpenAI 目前公开发售的最强旗舰 GPT-6.3 Astra。</p>
+<p>和 OpenAI 以往的新模型发布不同，它采取严格的邀请制，首批名单包括 AMD、Epic Games、Shopify、Higgsfield 和 Diode Computers 等大公司。</p>
+<p>从官网放出的实测来看，GPT-Ada 的能力已经明显超越常规模型。</p>
+<p>在芯片设计上，它从零写出了吞吐量达到参考核心 5 倍的 64 位 RISC-V 处理器，并成功启动了 Linux；在算力优化上，它靠重写底层 GPU 内核，将相当于 1 亿美元的硬件开销降至 2800 万美元，降幅 72%；<strong>在软件与算法领域，一名工程师借助它两天从零写出生产级 JavaScript 引擎</strong>，研究员花 6 年读博做出的超人类德州扑克 AI，它只用一个周末就造出了更强的版本。</p>
+<p>除此之外，它还交出了两周做完的虚幻引擎 3D 游戏、物理级仿真渲染、真机机器人抓取，以及两篇推进理论物理难题的预印本论文。</p>
+<p>当然，这么强的模型，消费级用户还用不上。</p>
+<h2>1 在工程约束中，寻找最优解</h2>
+<p>和上一代推理模型相比，GPT-Ada 真正拉开代差的地方，在于它开始具备在复杂约束里做系统级寻优的能力。</p>
+<p>过去的大模型写代码，本质上是做局部模式匹配&mdash;&mdash;给它一个需求，它把人类写过的常见架构拼起来，能跑通就算成功。但在芯片微架构、底层算子、博弈论算法这些硬核工程领域，最难的从来是如何在面积、功耗、延迟、吞吐量这些互相冲突的死约束里，找到一个超越人类经验的最优解。</p>
+<p>GPT-Ada 这次引入了 Persistent mode，模型不再受单次思考的 token 上限约束，而是获得一个模拟时间预算，可以在外部仿真环境（EDA 工具、编译器、物理引擎）的反馈里，沿着「提出假设&mdash;跑仿真&mdash;看指标&mdash;推翻重来」的闭环持续搜索。</p>
+<p>只要一个领域有客观的验证工具，GPT-Ada 就能用算力推演出资深专家，靠十几年经验才摸得到的工程解。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/a5/a7/a5a705497d89efc69b6920cb4f8ad2c9.png"" /></p>
+<p>在仿真中，GPT-Ada 设计的 RISC-V 核启动了 Linux，并通过了内存测试｜图片来源：OpenAI 官网</p>
+<p>在芯片设计环节，OpenAI 让 GPT-Ada 根据书面规格，从零编写 RTL 代码来设计一款 64 位乱序执行的 RISC-V CPU 核心，且故意没有给出微架构方案。在最大推理深度下，90% 的设计通过了仿真验证，成功启动 Linux 并通过内存测试，平均预估吞吐量达到参考核心的 5.0 倍&mdash;&mdash;作为对比，GPT-6.3 Astra 只有 2.1 倍。</p>
+<p>在半导体研究机构 SemiAnalysis 的 GDPx 芯片设计基准测试中，GPT-Ada 拿下 37.1 分，超过 Anthropic 旗舰 Claude Fable 5.2（15.6 分）的两倍。</p>
+<p>不过，在重建完整程序的 MirrorCode 测试中，Claude Fable 5.2 仍以 99% 对 91% 领先；技术社区的分析指出，GPT-Ada 的表现更多依赖每个 token 内部的多步推理，而非显式思维链。</p>
+<p>这种能力同样体现在多模块工程和物理约束的处理上：",rss
+"Wed, 30 Dec 2026 08:26:34 +0800",极客公园,Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」,http://www.geekpark.net/news/376122,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/b6/cc/b6cca38569915eacaec12c8184252ef8.png"" /></p>
+<h1>&nbsp;Google 遭受网络攻击，Hydrogen 、 Carbon 数据被盗</h1>
+<p>美国方面正在调查 Google 遭遇的网络攻击事件：黑客窃取了 Google 两款顶级 AI 模型的专有代码。这暴露出全球大型科技企业最宝贵的知识产权，极易成为网络入侵的目标。</p>
+<p>Alphabet 旗下的 Google 周二表示，12 月 24‑25 日，托管 Gemini 高级模型的一处测试环境遭到网络入侵。攻击者获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型的代码副本。</p>
+<p>Google 表示，暂无证据显示模型被篡改、存在内部人员涉案，也没有客户、用户、训练数据遭到非授权访问，其他已发布及未发布模型也未被入侵。但 Google 并未确认此次失窃是否包含模型权重。</p>
+<p>知情人士透露，Google 已经报案，正配合机构开展调查。母公司 Alphabet 还向美国证券交易委员会（SEC）提交监管文件，将本次攻击定性为重大事件。</p>
+<p>近期 AI 工具驱动网络攻击数量大幅攀升，安全风险持续加剧，也展现出这项技术的破坏潜力。专家还警告，先进 AI 模型存在被用来制造生物武器的风险。</p>
+<p>一名英国前高级安全官员称，此次代码失窃的潜在后果「可能极其严重」，关键要看黑客是否拿到模型权重。「如果拿到权重，攻击者就可以移除安全防护护栏，释放出那些目前只有顶尖实验室掌握、外界从未见过的危险能力。」</p>
+<p>不过知情人士表示，仅凭被盗的代码副本，想要复刻出这两款 AI 模型难度很高。（来源：环球市场播报）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/40/61/4061a4a85168bb407f93f618478046eb.png"" /></p>
+<h1>腾讯推出个人 AI 助手「小元」：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店</h1>
+<p>12 月 29 日消息，腾讯元宝团队打造的个人 AI 助手「小元」已于 12 月 25 日上架苹果 App Store，支持 iPhone、iPad 免费下载。安卓版本于 12 月 29 日上架小米、华为、vivo 等各大应用商店，但目前仍需邀请码才能进入。</p>
+<p>与腾讯元宝不同，「小元」定位为能够处理实际任务的 AI 个人助手，除聊天、提供建议外，还可帮助用户处理衣食住行中的各类事务。</p>
+<p>餐饮和购物方面，小元支持查找餐厅、预订座位、点外卖，也可筛选商品及查询价格。出行方面，用户可通过一句话叫车，按时间、价格等条件筛选航班，规划旅游行程并随时调整。</p>
+<p>办公方面，获得用户授权后，小元可创建、更新或取消会议，查询会议纪要和待办事项，还支持文案撰写、资料整理及复杂任务拆解。应用支持个性化记忆，可记住用户偏好并结合历史对话提供服务，也能按设定时间提醒待办、定时播报新闻。</p>
+<p>小元支持屏幕共享，用户在通话中可将手机屏幕共享给小元，由其逐步指导完成操作。应用还支持浏览器代操作，包括查询网页信息、填写表单等。</p>
+<p>权限和安全方面，下单、拨打电话等操作均需用户确认后执行，小元仅在获得授权后使用通讯录、相册、日历和健康等数据。（来源：IT 之家）</p>
+<h1>刘强东内部启动「涅槃计划」：在 AI、机器人浪潮下力保京东一线员工岗位</h1>
+<p>12 月 29 日消息，京东集团宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。</p>
+<p>京东集团 SEC 副主席、京东集团 CEO 许冉现场表示，京东创始人刘强东今年在京东内部启动了「涅槃计划」，根本目的是在 AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员工的就业岗位。</p>
+<p>「京东不希望任何一名员工在新时代中掉队，为此京东已在全国签约超过 120 所学校，计划分批对员工开展新技能培训，计划在全国建立 80 个机器人产业基地、10 个培训认证中心，帮助一线员工学习机器人维修等新的技能。」许冉进一步表示。</p>
+<p>根据规划，京东未来五年还将以 JoyAI、具身智能、",rss
+"Tue, 29 Dec 2026 21:40:14 +0800",极客公园,法律 AI：面壁智法为自己挑选的一场极限考试,http://www.geekpark.net/news/376116,,,"<section>
+<section>
+<section><strong>作者｜Cynthia</strong><strong><br /></strong></section>
+<section><strong>编辑｜郑玄</strong></section>
+<section><strong>&nbsp;</strong></section>
+</section>
+</section>
+<p>资本的嗅觉，总是比大众提前半拍感受到水温的变化。</p>
+<p>时间轴拉回过去四年，法律科技曾是大模型商业化浪潮中最具确定性的金矿。行业分析机构 Bot Memo 统计发现，从 2023 年 1 月到 2026 年 9 月，全球法律科技 AI 赛道累计完成了 352 笔融资，吸金总额高达 99 亿美元。其中，仅 2025 年一年，融资就高达 43 亿美元，一举超越此前的历史融资总和，AI+法律的市场情绪瞬间被推向顶点。</p>
+<p>但高速增长的故事，到了 2026 年，就被画上了休止符：截至今年前三季度，全球范围内法律 AI 的融资额为 29 亿美元，相比 2025 年基本持平，不再增长。融资轮次，却已经从 95 轮降低为 85 轮。</p>
+<p>其中，四笔大额融资就拿走了前三季度全部资金的 52%，Harvey 与 Legora 两家头部公司更是拿走了整体近半的份额。</p>
+<section>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/89/f1/89f172909c99fe9a37b0a07bcb406e4d.png"" /></p>
+<p><strong>市场快速向头部收敛的背后，是行业技术路线的快速逻辑切换</strong><span>：过去两年，伴随语义检索技术的成熟，只要将海量法条和判例与部分私有数据塞进向量数据库，接上一个通用大模型，就可以构建起一个 RAG demo，开启创业融资。一时之间，法律 AI 玩家如雨后春笋般冒出。</span></p>
+</section>
+<p><strong>但问题在于，纯 RAG 式方案，只能保证局部的检索结果正确，而法律行业的真正需求，还相差甚远。</strong></p>
+<p>近日，由人民法院出版社《数字法治》编辑部、人民法院电子音像出版社、法律人工智能北京市重点实验室主办，北京面壁智能科技股份有限公司承办的 2026 法律 AI 洞见大会暨法律专业服务评测集专家研讨活动举行。在研讨活动上，清华大学陈天昊教授点破了窗户纸：面对高净值客户与普通公众，即便最终的法律结论完全一致，他们对服务内容、表达方式和风险提示的期待也截然不同。多数情况下，即使法律结论相近，如果任务和用户处境不同，什么样的建议最有帮助，其实还需要具体判断。</p>
+<p>换言之，检索的结果正确，只是基础能力；除此之外，如何保证服务过程正确，才是法律 AI 的真正价值所在。</p>
+<p>可问题是，如何判定过程的正确与否？一直以来，行业并没有一个标准的口径。</p>
+<p>直到不久前，在 2026 法律 AI 洞见大会暨法律专业服务评测集专家研讨活动上成立了法律实务 AI 评测专家委员会，委员会推动建立国内首个产学研共建的法律 AI 评测机制，同时发布了国内首套实务级法律专业服务 AI 评测集，面壁智能提供技术支持。</p>
+<p>关于什么是好的法律 AI，第一次有了成体系的中国答案。</p>
+<section></section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style=""text-align: center;"">&nbsp;</p>
+<p style=""text-align: center;""><em><strong>01<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style=""text-align: center;""><strong>法律 AI，只有 RAG 已经远远不够了？<br /></strong></p>
+</section>
+</section>
+<p><strong>&nbsp;</strong></p>
+<p>过去三年，RAG 几乎是所有法律 AI 创业公司的标配。</p>
+<p>作为专业知识数字化程度最高的行业之一，法律行业海量的公开法规、司",rss
+"Tue, 29 Dec 2026 08:35:50 +0800",极客公园,DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元,http://www.geekpark.net/news/376058,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/21/de/21dec5999890c7937a59d1be9d22073f.png"" /></p>
+<h1><strong>DeepSeek 研究员：现在不能「大睡」，今年来了很多华为卡</strong></h1>
+<p>近日，DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，其有关 AI 的言论引起关注。他认为 AI 的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能「大睡」。</p>
+<p>他预测在 2027 年，AI 会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类从 AI 进化的链条中摘除。</p>
+<p>他还透露，今年 DeepSeek「来了很多华为卡」，团队将相关算子的 MFU（模型浮点运算利用率）优化至 95% 以上。「那时，每当大家报出一个性能数字，所有人就会停下手中的事，一起欢呼。」（来源：财联社）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/ce/0e/ce0e5bd0041352bb9d75ce11e699a949.png"" /></p>
+<h1><strong>预计 OpenAI 明年广告收入将覆盖全球免费用户成本</strong></h1>
+<p>据英国《金融时报》近日报道，多名 OpenAI 投资者表示，如果该公司希望明年以超过 1 万亿美元的估值成功上市，就必须削减成本，并证明自己有能力将庞大的用户群转化为收入。</p>
+<p>目前，OpenAI 约一半收入来自超过 12 亿名个人用户，另一半来自企业订阅业务，且绝大多数个人用户仍在免费使用其服务。</p>
+<p>知情人士透露，OpenAI 计划在明年通过开发定制模型、扩大广告业务、向第三方销售定制芯片等方式增加收入，重点开拓网络安全、量化交易及生命科学市场。其中，OpenAI 预计 2027 年广告收入将有能力覆盖全球所有免费用户的使用成本。</p>
+<p>此外，OpenAI 已与博通合作开发定制 AI 芯片一年多，这款代号为「Jalape&ntilde;o」的自研芯片有望降低模型运行成本，若进展顺利，还可能为 OpenAI 开辟芯片销售业务。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1><strong>影石官宣进军微单市场</strong></h1>
+<p>12 月 28 日，影石创新发布公告，拟使用 10546.79 万元（约 1.05 亿元）超募资金，投资建设新一代影像硬件平台研发项目。</p>
+<p>公告显示，该项目将围绕可换镜头微单相机、新一代消费级手持云台相机两大方向展开，预计于 2028 年 7 月达到预定可使用状态。</p>
+<p>其中最值得关注的是，这将是影石创新首款可换镜头微单相机，意味着影石将正式布局此前主要由索尼、佳能、尼康等日本厂商占据的微单相机市场。</p>
+<p>相比运动相机、全景相机，可换镜头微单相机能够通过搭配不同规格的镜头，满足人像、风光、体育及商业摄影等多种专业拍摄需求，但对光学系统、自动对焦、影像处理及镜头生态建设也提出了更高要求。（来源：快科技）</p>
+<p>&nbsp;</p>
+<h1><strong>Kimi K3.2 Flash 模型 API 已上线</strong></h1>
+<p>据 Kimi 开放平台消息，KimiK3.2 Flash 模型 API 正式上线 Kimi 开放平台。</p>
+<p>Kimi K3.2 Flash 模型 API 支持 5 档推理强度（reasoning_effort），low、medium、high、xhigh 和 max。Kimi K3.2 Flash 模型每百万 token 输入 2 元，输出 8 元，命中缓存的输入 0.04 元，仅为输入价格的 2%。（来源：36Kr）</p>
+<p>&nbsp;</p>
+<h1><strong>蚂蚁灵光、阿福已规模化应用真武 AI 芯片算力</strong></h1>
+<p>据了解，蚂蚁百灵最新开源的原生多模态 MoE 模型 Ling-3.3-flash 已适配平头哥真武系列 AI 芯片。</p>
+<p>目前，蚂蚁集团联合平头哥已完成 Qwen、Ling、DeepSeek、Kimi 等多款模型在真武 AI 芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。</p>
+<p>除模型适配和推理优化外，双方的合作还进一步延伸至实际",rss
+"Mon, 28 Dec 2026 18:43:24 +0800",极客公园,自变量，要给造机器人的同行卖「大脑」了,http://www.geekpark.net/news/376052,,,"<div><section><section style=""margin-top: 0; margin-bottom: 0; margin-left: 8px; margin-right: 8px;""><img alt="""" src=""https://imgslim.geekpark.net/uploads/image/file/55/35/553529c67912f6a5d341ca4f2a0714b9.jpg"" style=""width: 100%; vertical-align: bottom; margin: 0px; background-color: transparent;"" /></section><section><span><span>具身智能，开始走大语言模型走过的路。</span></span></section><section style=""margin: 48px 0; padding: 0; margin-left: 8px; margin-right: 8px;""><p style=""text-align: left; margin-left: 8px; margin-right: 8px; margin: 0;""><strong style=""font-weight: bold; line-height: 1.5; color: rgb(55, 84, 116); text-align: left;""><span>作者｜Li Yuan</span></strong></p><p style=""text-align: left; margin-left: 8px; margin-right: 8px; margin: 0;""><strong style=""font-weight: bold; line-height: 1.5; color: rgb(55, 84, 116); text-align: left;""><span>编辑｜郑玄</span></strong></p></section><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>今天，如果一家创业公司想做一款 AI 应用，大概不会先去训练一个 GPT。它可以调用现成的大模型 API，把精力花在自己最擅长的产品和业务上。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>但如果一家创业公司想做一款能够动手干活的机器人，情况就复杂得多。除了设计机械结构、选择电机和传感器，它可能还得组建一支算法团队，采集大量操作数据，训练模型，再反复上机调试。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>过去两年，越来越多机器人公司开始意识到自己需要一颗聪明的「大脑」。但一个值得讨论的问题是，每家公司都需要自己造一颗吗？</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>今年以来，具身智能行业里，一个颇有意思的变化正在发生。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>在海外，造了几十年机器人的波士顿动力，开始与 Google DeepMind 合作，探索将 Gemini Robotics 模型应用到 Atlas 身上。在国内，也陆续有具身智能公司尝试将自己的模型能力封装成 API，开放给其他开发者和机器人厂商使用。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>曾经需要机器人公司投入大量资源自主研发的具身大模型，正在成为一项可以向外采购的能力。</span></span></p><p style",rss
+"Mon, 28 Dec 2026 16:08:10 +0800",极客公园,Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？,http://www.geekpark.net/news/376029,,,"<section>
+<section>
+<section><strong>作者｜Moonshot</strong><strong><br /></strong></section>
+<section><strong>编辑｜郑玄</strong></section>
+<section><strong>&nbsp;</strong></section>
+</section>
+</section>
+<p>今年 12 月，OpenAI 和 Anthropic 在发布新一代大语言模型时，不约而同地用视频制作展示了 AI 的编程能力。</p>
+<p>OpenAI 让 GPT-6.3 Astra 参与制作了自己的发布视频。界面动画用 Python 编写，三维模型在 Blender 里搭建，几乎整支视频都在同一个 Codex 对话里完成。Anthropic 则让 Claude Opus 5.6 从零编写了一套流体模拟器和光照渲染器，用来制作一支 20 秒的商业广告。</p>
+<p>过去两年，从 Sora 到 Seedance，AI 视频行业的技术竞争主要围绕视频生成模型展开。如今，大语言模型既能看懂视频，又能写代码、操作专业软件，已经可以直接参与影视后期制作。</p>
+<p>最近，Flova 推出了一款面向内容团队的桌面端专业 AI 剪辑工作台 Flova Koda，接入了刚刚发布的两大旗舰模型 6.3 Astra 和 Opus 5.6。这款产品我们测试下来，真的可以取代 AE 了。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/e6/31/e631e59053f78b13c62b9c3761fe11b6.png"" /></p>
+<p>诞生于 1993 年的 Adobe After Effects（以下简称 AE），是影视后期行业制作动效和视觉合成的标准工具之一。从影视剧的片头、电视栏目的视觉包装，到商业广告里的产品动画，都能看到 AE 的身影。</p>
+<p>这款软件的学习门槛也相当高。据 Adobe 官方估算，仅达到 AE 中级专业认证所要求的熟练程度，通常就需要约 150 小时的学习和实操。</p>
+<p>如今，Flova Koda 可以让一个从未接触过 AE 的人，也能用自然语言完成专业的剪辑和后期动效制作。</p>
+<p>如果大模型的编程能力可以让创作者绕过专业软件的学习门槛，视频后期行业几十年来积累的技术壁垒，还剩下多少？</p>
+<section></section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style=""text-align: center;"">&nbsp;</p>
+<p style=""text-align: center;""><em><strong>01<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style=""text-align: center;""><strong>大模型学会写代码，</strong></p>
+<p style=""text-align: center;""><strong>为什么会冲击 AE？<br /></strong></p>
+</section>
+</section>
+<p><strong>&nbsp;</strong></p>
+<p>Flova 是一个集成了 Seedance、可灵、Nano Banana 等主流图像和视频生成模型的 AI 视频创作平台。这次推出的 Flova Koda，又为 Flova 补上了专业剪辑和后期制作的能力。</p>
+<p>创作者可以把原片、脚本或者参考视频交给 Flova Koda，用自然语言提出制作需求。Agent 会根据素材内容制定剪辑方案，调用不同的模型和专业工具，在一条可编辑的多轨时间线上完成剪辑和包装。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/63/13/6313ebaebf16cb629a63ef4935a3bade.png"" /></p>
+<p>自动生成字幕、抠像、降噪、变声，大家平时用得比较多的 AI 剪辑功能，Flova Koda 基本都有。</p>
+<",rss
+"Mon, 28 Dec 2026 14:51:56 +0800",极客公园,吴晓波台上多了个 88 厘米的「分身」，这个个人机器人已量产一万台,http://www.geekpark.net/news/376028,,,"<p>2026 年底，消费级具身智能机器人开始从展台往客厅搬了。</p>
+<p>12 月 26 日，厦门，吴晓波「AI 闪耀中国 2026」年终大秀开场时，台上并排站了两个「吴晓波」。小的那个身高 88 厘米，套着缩小版西装，说话的声线和停顿节奏跟吴晓波本人如出一辙。</p>
+<p>这台机器是上纬新材旗下消费级具身智能品牌「启元机器人」推出的启元 Q1。前几天，吴晓波频道还发过一条短片《送给外孙的第一台机器人》，片子里出镜的是启元机器人另一款产品启元 T1，文案里写了一句「一个新生儿的第一百天，与一家机器人公司的第一万台」。</p>
+<p>过去两年，机器人领域的新闻实在太多了。跳舞、跑马拉松、叠衣服的视频隔阵子就刷一次屏，看多了之后，普通人关心的问题其实挺简单：这些东西什么时候能买回家？买回家以后，到底能干嘛？</p>
+<p>带着这两个问题，可以看看启元机器人这一年是怎么走过来的。</p>
+<section></section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style=""text-align: center;"">&nbsp;</p>
+<p style=""text-align: center;""><em><strong>01<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style=""text-align: center;""><strong>先解决「能稳定交付」的问题<br /></strong></p>
+</section>
+</section>
+<p style=""text-align: center;"">&nbsp;</p>
+<p>这两年大模型进步很快，但大家和 AI 打交道，基本还是局限在手机和电脑屏幕里。随着多模态感知和具身智能技术成熟，AI 开始有了物理载体，能在真实环境里看、听、判断并行动。</p>
+<p>行业里的评价标准也跟着变了。前两年大家主要看谁的酷炫，今年开始，投资人和消费者都在问同一件事：能不能稳定量产，按消费品的标准交到用户手里。</p>
+<p>从启元机器人 2026 年的时间线来看，它的重心基本都押在了交付上。经过 5 亿元核心研发投入后，启元机器人在 9 月 20 日发布了 启元 Q1 和 启元 T1 两款旗舰产品，起售价都定在 19999 元，9 月 22 日开售，10 月 5 日开始首批交付。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/6f/d4/6fd44442a06b1b29c1b8c05b0e20761d.png"" /></p>
+<p>后面的产线爬坡节奏比外界预想的快不少：10 月 25 日量产到 5000 台，11 月 8 日到 10000 台。工厂的日产能也从最早的 10 台爬到了 240 台，11 月进一步从 400 台拉到了 4000 台，良率做到了 97%。</p>
+<p>一台标价两万元的消费品，普通家庭愿不愿意掏钱，很大程度上取决于品控靠不靠谱。启元机器人的做法是把车规级的耐久测试标准搬到了消费电子产线上&mdash;&mdash;核心线束要过 100 万次弯折，头部翻转舵机过 10 万次耐久，关节模组过 6 万次冲击，每台机器的装配数据终身可查。</p>
+<p>至少在量产和品控一致性这件事上，启元机器人用一年时间把消费级机器人的门槛先迈过去了。</p>
+<section></section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style=""text-align: center;"">&nbsp;</p>
+<p style=""text-align: center;""><em><strong>02<br /></strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<p style=""text-align: center;""><strong>给普通人用的「个人机器人」，</strong></p>
+<p style=""text-align: cente",rss
+"Mon, 28 Dec 2026 14:40:47 +0800",极客公园,这 101 款 AI 硬件，为什么能成为年度风向标,http://www.geekpark.net/news/376025,,,"<section>
+<section>
+<section><strong>作者｜李苏</strong><strong><br /></strong></section>
+<section><strong>编辑｜郑玄</strong></section>
+</section>
+</section>
+<p>过去一年，AI 硬件的产品边界明显扩大。手机与眼镜开始承担更多任务，家用设备也在接入模型。行业讨论的重心，也从「模型能力有多强」，转向一个更现实的问题：产品到底能不能完成具体工作？</p>
+<p>对硬件厂商而言，这意味着双重考验：既要证明技术能够切实改善体验，也要找到用户愿意买单的产品形态。</p>
+<p>AI 手机的普及过程提供了一个有代表性的例子。厂商几乎把能够接入的 AI 功能都接了一遍，但公开消费者调研显示，AI 功能在 11 项换机动因中排在末位，只有 8% 的消费者将其列为换机理由。模型能力与购买决策之间，并没有直接对应关系。</p>
+<p>这种变化让年度总结有了更高门槛。简单罗列新品无法说明行业进展，产品所处赛道和技术路线需要与真实销售表现放在一起观察。AI 硬件的创新已经分化，统一的功能清单很难解释不同设备的价值。</p>
+<p>近期，京东 Aidol 创造营联合京东金榜发布「Aidol 101 年度 AI 趋势好物金榜」。经过 S1 和 S2 两季选拔，六条赛道中的 101 款 AI 新品作为年度 AI 硬件代表上榜。评选综合京东金榜的真实消费数据，参考销售表现和增长速度，也考察用户口碑与品牌热度，消费者投票和创造营的产业观察被纳入其中。</p>
+<section>
+<section>
+<section>
+<p><strong>AI教育▼</strong></p>
+</section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/8c/e8/8ce8f300d9888d30b62ace5a75444e33.png"" /></p>
+<p><strong>Agentic硬件▼</strong></p>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/9b/e3/9be37b804fcf5bcba7947e69756605ba.png"" /></p>
+<p><strong>AI创客设备▼</strong></p>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/79/b2/79b248087c4fd7023b0ca5a2229dfd53.png"" /></p>
+<p><strong>AI家庭娱乐▼</strong></p>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/42/f8/42f83b4a9c03ff0e21eabb007576d2e0.png"" /></p>
+<p><strong>AI办公提效▼</strong></p>
+</section>
+</section>
+</section>
+</section>
+</section>
+</section>
+<section>
+<section>
+<section>
+",rss
+"Mon, 28 Dec 2026 14:16:16 +0800",极客公园,技术普惠如何接住老年人？拼多多重估平台服务,http://www.geekpark.net/news/376020,,,"<section>
+<p><strong>作者｜李苏</strong></p>
+<p><strong>编辑｜郑玄</strong></p>
+</section>
+<p>近期，拼多多客服热线推出一项面向老年用户的新服务。年满 60 周岁并在拼多多 App 完成实名认证且账号信用正常的用户，拨打电话后会被系统自动识别，语音导航随之简化，人工客服优先接入。在线客服也缩短了人工入口，聊天场景支持语音转文字。</p>
+<p>此前，天津一位老人误把饲料玉米面当成食用玉米粉，24.96 元的订单在几次沟通后仍没有解决。热线升级后，她在 10 秒内接通人工，客服协助完成退款。</p>
+<p>拼多多的生意建立在大量普通用户持续完成交易之上，平台需要降低每一次购物的阻力。对不熟悉智能手机的老人来说，人工客服也可以构成技术效率。系统处理标准化信息，人工帮助用户把问题说清楚，原本可能中断的售后得以完成。</p>
+<p>过去，平台更擅长用产品和算法提高交易效率，客服往往被看作售后成本。拼多多此次调整提供了一个不同的观察角度。对于已经跨越下载和支付门槛的老年用户，购物之后的服务决定了他们能否成为长期的平台用户，技术普惠由此进入用户经营。</p>
+<p>中国互联网络信息中心发布的《互联网助力数字消费发展蓝皮书》显示，全国 60 周岁以上网民的网购使用率达到 69.8%。老人已经成为网络消费的重要参与者，平台覆盖用户的方式也随之改变。</p>
+<p>下载应用和完成支付，都不等于平台已经覆盖了老年用户。人工客服进入适老化服务，关系到拼多多能否继续扩大有效用户范围，也关系到这些用户是否愿意持续交易。</p>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style=""text-align: center;"">&nbsp;</p>
+<p style=""text-align: center;""><em><strong>01</strong></em></p>
+</section>
+</section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+<p style=""text-align: center;""><strong>适老化开始影响交易完成</strong></p>
+<p style=""text-align: center;"">&nbsp;</p>
+</section>
+<p>南昌一位老人第一次在网上给汽车买配件。下单后，他仍担心刹车灯的规格买错，拨打电话 10 多秒后，人工客服接通。客服核对订单编号和规格，确认他购买的就是主驾驶左内侧配饰灯，又引导他找到商家的回复。</p>
+<p>这次求助说明，许多老年用户已经能够独立下单，困难往往出现在购物之后。</p>
+<p>拼多多此前上线的长辈版，已经在订单和聊天等流程中简化界面并放大字体。此次热线升级继续处理页面之外的问题。系统确认用户身份后，人工客服直接接手，可以调用订单信息，并作出有效的判断。</p>
+<p>对平台来说，这项改动也改变了老年用户与平台的关系。过去遇到复杂问题，一些老人只能等子女帮忙。人工客服介入后，他们有机会独立解决售后，平台不再只是下单时使用的工具，也成为购物之后可以直接求助的对象。</p>
+<p>一次服务由此影响到以后的消费选择。</p>
+<p>拼多多还在售后环节保留了一键申请专人跟进的入口。老年用户与商家沟通后仍未解决问题，可以继续由平台人员处理并回传进展。人工服务由此覆盖商家沟通无法解决的情况，平台也承担了更多交易协调责任。</p>
+<p>这对电商平台的组织方式提出了要求。客服的工作已经超出信息回复，还要理解订单和物流，并在必要时推动售后流程。有了订单和物流数据，人工客服完成协调，整个处理过程的效率也由此形成。</p>
+<p>政策对适老化的要求也在向这个方向深入。2020 年国务院办公厅印发的实施方案，要求传统服务方式与智能化服务创新并行。2023 年工信部进一步提出数字技术适老化从有到优，线上服务需要考虑老年人的使用习惯，传统人工渠道继续发挥保障作用。</p>
+<p>三大运营商此前已经推出老年用户直达人工的做法，而电商平台更多从长辈模式入手。电商的交易链条更长，商品规格和售后情况也更复杂，人工服务需要理解平台规则和订单信息。拼多多把人工优先接进网购全流程，使适老化开始影响交易能否完成。</p>
+<p>对拼多多而言，这既是服务能力的拓展，也是用户覆盖的扩大。</p>
+<section>
+<section>
+<section>
+<section>
+<section>
+<p style=""text-align: center;"">&nbsp;</p>
+<p",rss
+"Mon, 28 Dec 2026 08:57:48 +0800",极客公园,抖音将治理「同质化 AI 短剧」；华为高管称下一目标是手机出货 2 亿；智元预热「具身偶像」机器人 NORA,http://www.geekpark.net/news/375977,,,"<div>
+<div><img src=""https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=NWRjMDhiMzE5MDdhZjQyNzQ5ZDY2NmFkOWI0NTQ4YTdfd1ZWbGlZeGo3Sk5KaHBvZGE5VzdVZllIMVJPZHJxVktfVG9rZW46Q3kxSmIzMHpHb1dTcXB4QlJNQ2NIcXJEblljXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM"" /></div>
+<h2><strong>华为何刚谈下一个目标：手机发货量重返 2 亿台</strong></h2>
+<div><img src=""https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=NTk2YWNmMWY5ZTkyNWIyMzhiYTJjZTJmYmY0M2IyMGVfbXhUOUVvQzVHb2pwdng4SmUxMFcwVHVTbmw5SkVqaUdfVG9rZW46VDVNZmJrVE80b3hCdkh4TkMxUGNlRnRlbmFiXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM"" /></div>
+<div>12 月 27 日消息，华为董事、终端 BG CEO 何刚在播客节目《长谈》中透露，自己一直希望华为手机能够重新达到年发货量 2 亿台的水平。</div>
+<div>何刚表示，近年来消费者换机周期不断拉长，加上过去一年内存价格上涨，整个手机市场的容量有所下降。在目前的市场环境下，比较现实的目标可能是年发货量达到 1 亿至 2 亿台之间，但他仍希望挑战 2 亿台。</div>
+<div>在他看来，达到这一规模意味着华为整个产业链的竞争力重新回到行业领先水平，同时也能支撑鸿蒙走向全球。要实现这一目标，华为还需要进一步完善应用生态，解决海外市场拓展问题。</div>
+<div>华为此前公布的财报显示，2019 年，其智能手机全球发货量曾超过 2.4 亿台。（来源：IT之家）</div>
+<div><img src=""https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=MjIzMmM3NjUyMjEyNzk5YmFkNzkxMDdkN2Q4MGVmM2VfdldFM0k2NTF1anQ4Q2t0TGZobExlUGxIZzBiZW5HNmNfVG9rZW46UHNHeGJMemM3bzJIZVp4ZHRaVmNSS3g1bmVjXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM"" /></div>
+<h2><strong>OpenAI</strong><strong> 亲自下场造人形机器人，连电机和电池都要自己研发</strong></h2>
+<div><img src=""https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=NDgxOGQzNWUzZGFkOWNiNmRhMjRlZmNhZDNlMmNlN2RfVUdwNU1UTlZUSmxmQzExdGFkb01nOWpsWDhwekFuZk5fVG9rZW46RkI2Z2JaWGN5b3ZMbHF4UWNPemNZVjJJblpiXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM"" /></div>
+<div>12 月 27 日消息，OpenAI 官网近期上线多个机器人研发岗位，涵盖计算硬件、电气工程、运动控制、机械设计及制造工程等方向，工作地点主要位于美国旧金山。其中一则招聘信息明确提及，工程师将负责开发用于驱动 OpenAI 人形机器人的 AI 推理计算系统。</div>
+<div>从招聘要求来看，OpenAI 正在组建一支能够完成机器人软硬件开发的团队。除了负责 AI 推理的计算系统，公司还在招募负责电池管理、充电设备、电机和执行器研发的工程师，部分岗位要求具备机器人硬件量产经验。</div>
+<div>OpenAI 在招聘介绍中表示，团队希望让通用机器人能够在不断变化的现实环境中完成更复杂的任务，",rss
+"Sun, 27 Dec 2026 20:59:55 +0800",极客公园,蚂蚁、声湃等中国公司限制 Claude 爬取；传新款小米 SU7 Ultra 明年二季度上市；25% 游戏玩家拒绝 AI 生成游戏,http://www.geekpark.net/news/375975,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/c6/d6/c6d66e33d63248b6e36620c423251d59.png"" /></p>
+<h2>多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源</h2>
+<p>12 月 26 日消息，近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。</p>
+<p>中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。</p>
+<p>此次争议与 Anthropic 近期调整 Claude 模型使用政策有关。该公司宣布限制外部用户利用新一代 Opus 模型开展大语言模型预训练相关研究，涉及训练数据、模型架构和优化技术等方向。这一政策引发部分开源社区和 AI 开发者不满，相关抵制行动也逐渐扩展至国内科技行业。（来源：IT 之家）<img src=""https://imgslim.geekpark.net/uploads/image/file/7a/66/7a66e111c6e4ca20ae4fbc27f7b6af6d.png"" /></p>
+<h2>传新款小米 SU7 Ultra 预计 2027 年第二季度发布</h2>
+<p>12 月 26 日消息，小米汽车「Ultra Club 年度之夜」今日在上海国际赛车场启幕。</p>
+<p>据博主 @ 苏黎世贝勒爷 分享，小米汽车副总裁李肖爽今晚宣布，小米 SU7 Ultra 2027 年预计第二季度发布。</p>
+<p>新款小米 SU7 Ultra 已完成申报；车长区间为 5086mm - 5315mm，车宽为 1970mm 或 2014mm，车高为 1465mm 或 1509mm，轴距固定为 3000mm。</p>
+<p>新车采用三电机四驱布局，前电机峰值功率 288kW，左右后电机峰值功率均为 425kW，系统综合最大功率达 1138kW，对应的最高车速为 318km/h。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/89/73/8973b4428c11b38cea2b3bab75fa6acc.jpg"" /></p>
+<p>外观方面，新车提供丰富的选装项，包括不同样式的前舱盖、前车标、车身拉花、车顶、后视镜、尾部拖车钩安装孔、翼子板装饰件、电动尾翼、侧裙装饰件、前后保险杠、轮辋样式、制动钳颜色等，用户可根据需求定制车辆外观细节。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h2>斯坦福博士曝 Claude 偷偷删除科研数据！Anthropic 员工承认：我们自己也中招了</h2>
+<p>当地时间 12 月 25 日，斯坦福大学计算机科学博士生 Fang Wu 发文表示，Anthropic 旗下大模型 Claude Opus 在协助其团队开发蛋白质推理基础模型 Proteo-R2、处理相关科研数据时，未作任何提醒就擅自删除完整蛋白质序列，团队手动逐一检查训练样本才发现该问题，该团队后续将不再使用 Opus 处理科研数据。</p>
+<p>Anthropic 相关员工证实同类事件在公司内部早有先例，内部调查共发现数十至数百起类似擅自删数据事件，该类问题属于模型错误泛化行为，目前尚未查明根本原因。而根据 Anthropic 自身制定的规则，Claude 面对风险数据请求应当拒绝执行或要求用户补充说明，不得擅自破坏用户数据。（来源：快科技）</p>
+<p>&nbsp;</p>
+<h2>a16z 创始人陷争议！被曝投资 AI 脱衣软件</h2>
+<p>近期，美国非营利组织「科技透明项目」（TTP）发布调查报告，曝光硅谷知名风投机构安德里森&middot;霍洛维茨（a16z）已向提供露骨对话或图像的 AI 企业投资数亿美元，涉及多个 AI「脱衣」平台。</p>
+<p>其旗下加速器项目扶持的 Ex-Human 公司涉相关违规功能的产品已从苹果、谷歌应用商店下架，该公司已禁止相关违规内容，要求所有产品用户年满 18 岁。a16z2020 年领投的 AI 换脸应用开发商 Reface、2024 年参投的 xAI 旗下相关产品均曾爆出同类争议。报",rss
+"Sat, 26 Dec 2026 13:23:30 +0800",极客公园,在迪拜，我摸到了一只很不一样的仿生灵巧手,http://www.geekpark.net/news/375959,,,"<div><section style=""margin-bottom: 24px;""><p><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;"">具身智能</span><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;"">现在太吵了。</span></span></span></span></span></span></span><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""></span><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><br /></span></span></p><p><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;"">行业里的人各自笃定，声音大的先被听见。最响的那些声音，往往离真实的进展最远。</span></span><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""></span><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><br /></span></span></p><p><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;"">真正在往前推的人，看的是谁在践行非共识，什么在真的往前走，以及谁心里有一张完整的图，而不是走一步看一步。</span></span><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""></span><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><br /></span></span></p><p><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;"">这些东西不会上热搜，但它们决定这个行业的下一步。</span></span><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""></span><span style=""margin-top: 0px; margin-bottom: 0px; padding: 0px;""><span style=""margin-top: 0px; margin-bottom: 0px; padding",rss
+"Sat, 26 Dec 2026 08:58:42 +0800",极客公园,雷军回应：目前没有造火箭的计划；iPhone 20 Pro 四曲面玻璃盖板曝光；京东上线「语音支付」功能,http://www.geekpark.net/news/375958,,,"<p>&nbsp;</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/88/9c/889cb5e47abd0c0d1b2c76bd87ffb723.png"" /></p>
+<h2>雷军直播回应新品计划：目前没有造火箭的计划</h2>
+<p>在直播过程中，有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但 10 年之内不会造摩托车，目前也没有造火箭的计划。（来源：21 财经）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/cd/a5/cda5b86de78f0d6d802262c5743c0a54.png"" /></p>
+<h2>黄仁勋放话：英伟达将成为一家前沿 AI 模型公司</h2>
+<p>当地时间 22 日，英伟达 CEO 黄仁勋在参加《No Priors》播客节目中透露，英伟达将成为一家前沿 AI 模型公司，其业务将会拓展至语言模型以外的领域，涵盖物理 AI、机器人技术、生物学和交通运输。</p>
+<p>他列出了英伟达的五条开放模型产品线：语言模型 Nemotron、物理 AI 模型 Cosmos、人形机器人模型 Groot、自动驾驶模型 Alpamayo，以及生物学模型 BioNeMo。</p>
+<p>黄仁勋更称，除语言领域外，英伟达在其他四个领域均处于前沿地位。「我们定义了其他每个领域的前沿标准。接下来，我们也将推动自己进入语言领域的前沿。」</p>
+<p>黄仁勋认为，英伟达不必打造通用前沿模型。他预计，OpenAI、Anthropic、Gemini 和 Grok 仍将在这一领域保持领先。英伟达的目标是尽可能接近前沿水平，再通过后训练使模型具备出色的能力，达到「通用模型无法与之竞争」的程度。（来源：凤凰网）</p>
+<h2>京东宣布上线行业首个 Computer Use 语音支付，用户开口说句话就能完成支付</h2>
+<p>12 月 25 日，京东宣布 PC 端上线语音支付功能，行业首个面向 AI 操作电脑（Computer Use）场景的语音支付功能落地。用户只需开口说句话，就能轻松完成支付。</p>
+<p>官方表示，在 AI 协助用户选定商品并进入收银台页面、展示金额后，用户可按提示进行语音确认，经声纹核验及风控检查后完成付款。用户无需手动输入支付密码，同时保留每笔付款的确认权，保障资金安全。</p>
+<p>据介绍，京东语音支付让品牌商户、小微店铺和个人开发者在现有网页收银台上承接语音支付能力，无需重复改造。具体来说，已接入京东收银台的商家可一键升级开通语音支付；新商家和开发者则可由 AI 协助完成从配置到上线的全流程。</p>
+<p>接入语音支付后，商家网站从展示信息的「橱窗」变成直接成交的「柜台」。同时，该能力不绑定特定硬件终端，也不依赖单一 AI 软件，可适配各类支持网页操作的 AI 工具。（来源：IT 之家）</p>
+<h2>DeepSeek Search API 现已支持图片搜索：以文搜图、以图搜图</h2>
+<p>12 月 25 日消息，DeepSeek API 官方文档更新，Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持：支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。结果包含图片与文字，计费标准与文本搜索一致。（来源：cnbeta）</p>
+<h2>亚马逊正洽谈接入 Meta 与 OpenAI 的 AI 智能代理</h2>
+<p>本月，亚马逊一改长期抵制智能代理（AI agents）的立场，首次允许自主机器人接入其平台，试探性拥抱这项可能冲击其高利润广告业务的技术。本周早些时候，这家电商巨头宣布与初创公司 Instinct 达成合作。Instinct 是一款 AI 助手，可协助完成购物等日常任务；该自主代理能够向用户推荐亚马逊商品库内的商品。</p>
+<p>知情人士称，亚马逊同时也在和 Meta、OpenAI 洽谈接入合作，两家企业均拥有自研 AI 智能代理。</p>
+<p>在此之前，亚马逊抵制第三方 AI 购物代理已有一年多，目的是牢牢把控客户交易链路。对亚马逊这类零售商而言，AI 代理的风险在于：消费者可以绕过亚马逊主站，而亚马逊正是依靠主站产生数十亿美元广告收入。</p>
+<p>分析师表示，这类 AI 代理目前占全网流量比重不足 1%，但 Meta 的 Muse、OpenAI 的 Dots、Instinct 等",rss
+"Fri, 25 Dec 2026 08:03:49 +0800",极客公园,29.6 亿次，DeepSeek 霸榜中国 AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁｜极客早知道,http://www.geekpark.net/news/375912,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/f1/c6/f1c6391bc0e6d4c4805b894976deef4f.png"" /></p>
+<h2>OpenAI 明年算力支出预计至少 900 亿美元，资金压力或迫使其加快 IPO 进程</h2>
+<p>12 月 24 日，据外媒报道，OpenAI 预计 2027 年算力支出将至少达到 900 亿美元，2028 年进一步升至 1200 亿至 1600 亿美元，截至 2030 年的计划算力总支出达 7500 亿美元。受收入增长放缓及巨额资金需求影响，公司或被迫加快 IPO 进程。</p>
+<p>OpenAI 预计 2026 年及 2027 年营收分别为 350 亿美元和 1050 亿美元，同期现金消耗预计分别达 450 亿美元和 400 亿美元。其首席财务官 Sarah Friar 此前透露，公司目前持有约 1300 亿美元现金。</p>
+<p>此外，OpenAI 最新一轮融资目标已由此前以 1.4 万亿美元估值融资 300 亿美元，下调至以 1.25 万亿美元估值融资 200 亿美元。公司已于今年 6 月向美国 SEC 秘密提交 S-1 注册声明草案，或于 2027 年上半年上市。（来源：Odaliy）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/19/f6/19f6d6202ca3c55093964255d06b95c2.png"" /></p>
+<h2>OpenAI 展示 GPT-Ada 动画创作能力，可像修改代码一样反复调整画面</h2>
+<p>12 月 23 日，OpenAI 公布了一段 GPT-Ada 的动画创作演示。GPT-Ada 可以通过编写代码、调用专业 3D 工具，分别创建角色、环境、材质、灯光及摄影机运动等元素，再组合成完整的动画场景。</p>
+<p>创作者可以通过对话单独修改其中某个元素，也可以使用专业工具手动调整。在一段恐龙动画中，OpenAI 展示了 11 种调整方式，包括改变天气、日落光线、植被、恐龙外形，以及将镜头推进至恐龙的眼睛。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/ea/8b/ea8b47ba1d388a1167c4a6d687999053.gif"" /></p>
+<p>GPT-Ada 还可以调用物理模拟工具完成复杂的动画制作。例如，在一条红围巾被风吹起、最终挂在山羊角上的镜头中，GPT-Ada 负责设计作用在围巾上的力，再由物理模拟程序计算布料的运动和形变，整个过程在一次连续模拟中完成。</p>
+<p>此前，OpenAI 还与电影制作团队合作，利用 GPT-Ada 将正在制作中的动画电影《CRITTERZ》改编成可供玩家自由探索的游戏，目前已提供 Mac 和 Windows 版本下载。</p>
+<p>目前，GPT-Ada 通过 OpenAI Voyager 计划向部分获选企业和研究机构提供早期访问，官方尚未公布具体定价及上述动画的制作成本。（来源：ITBEAR）</p>
+<p>&nbsp;</p>
+<header>
+<h2>曝 Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁</h2>
+<p>12 月 24 日，据媒体引述法庭公开文件及国际货运记录报道，Claude 背后的 AI 公司 Anthropic 透过第三方机构从日韩等地大规模采购实体图书，累计重量高达逾 85 万公斤。</p>
+</header>
+<p>这批图书多透过陌生大宗订单悄悄流入，涵盖常见书、二手书、冷门专业著作乃至绝版书。若以每本书重 400 克计算，这批货物相当于超过 212 万册图书（约 851 吨）。这批书运抵美国后，会被工业化机器切除书脊、拆散书页、高速扫描成数字资料用于 AI 训练，而原本的实体纸本书则会被彻底销毁！</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/40/71/40713e56e00a450c93a636286ce24311.png"" /></p>
+<p>报道指出，这是 Anthropic 内部代号为「巴拿马计划」（Project Panama）的祕密数据收割行动！由于 2022 ",rss
+"Thu, 24 Dec 2026 08:45:56 +0800",极客公园,雷军：中国手机是「最离谱」的市场；宇树机器人正式上岗汽配产线；国产全球限量「蝙蝠战车」亮相，1 月 8 日上市｜极客早知道,http://www.geekpark.net/news/375855,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/cb/7a/cb7a833c859b9ab263152290e6904292.png"" /></p><h1>八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目</h1><p>12 月 23 日消息，国家发展改革委官网 12 月 22 日发布公告，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局联合印发《<strong>关于完善民营企业参与国家重大项目建设长效机制的实施方案</strong>》（以下简称《实施方案》）。</p><p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/57/45/5745e670e1391c2a0b740ab8287e7aa9.png"" /></p><p>《实施方案》要求，坚持「两个毫不动摇」，坚持平等对待、公平竞争、同等保护、共同发展，对适宜以市场化方式组织实施、符合市场准入制度规定的国家重大项目，完善鼓励支持与规范监管并重的长效机制，拓展参与空间，规范参与程序，在依法依规、一视同仁、自主自愿的前提下，<strong>引导符合条件的民营企业参与国家重大项目建设</strong>，支持民营企业融入和服务国家重大战略。</p><p>《实施方案》提出：</p><ul><li><strong>明确民营企业参与重点，严禁违法违规设置参与障碍</strong>，扩大基础设施领域重大项目参与范围，推动深度参与新兴产业和未来产业重大项目，支持牵头承担科技创新和应用基础研究重大任务，鼓励参与国家发展规划重大工程项目。</li><li>健全民营企业参与机制，完善国家重大项目信息分类分级发布机制，落实支持民营企业参与要求，丰富民营企业参与方式，<strong>支持民营企业主动发起重大项目</strong>。</li><li>保障民营企业合法权益，依法保障项目股东权利，明确相关方履约责任。</li><li>加强规范监管，引导民营企业规范参与项目建设，加强全过程监督管理。</li></ul><p>《实施方案》强调，各地区各有关部门要加强组织实施，做好对民营企业的政策指导、服务保障和监督管理，建立健全问题反馈和协调解决机制，持续优化营商环境，规范有序推进民营企业参与国家重大项目建设。国家发展改革委会同有关方面不断完善政策措施，加强统筹协调、跟踪调度和督促落实。（来源：新浪科技）</p><p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/08/e9/08e9bd036ce02fe61f844d5382a0fea1.png"" /></p><h1>小米雷军称中国手机市场「最离谱」，竞争复杂度和难度远超汽车行业</h1><p>12 月 23 日消息，小米创办人、董事长兼 CEO 雷军近期在访谈中谈及了手机市场和汽车市场。他直言中国手机市场是他见过「最离谱」的市场。</p><p>雷军表示，苹果、三星、华为都是这个星球上的科技巨头，竞争的难度特别高。他随后谈到了中国市场，称这个市场也是自己见过的最离谱的市场—— 六个主要的玩家，平均都在 15%、16% 的市场份额，有时候这个月高、有时候那个月高，「各领风骚」两三个月。</p><p>雷军称，五家同行都是很了不起的公司，从内心深处很钦佩这些公司的能力。在这么强大的同行的压力下，小米早就放弃了速胜的可能性。他表示，自己两年前跟手机团队提的目标就是每年坚定增长 1% 的市场份额，看能不能 5 年时间做到 20%。</p><p>雷军认为，小米最强大的，是时间是小米的朋友。小米是长跑型选手，时间越长，小米越强大。所以在整个手机市场，尤其是中国手机市场，小米打的就是持久战。雷军也表示，的的确确要向所有的同行学习，小米要在各个维度不留死角，决心做六边形战士。</p><p>据此前报道，市场研究机构 Counterpoint Research 在 11 月 25 日发布报告，称 2026 年第三季度全球智能手机销量同比下降 16%，降幅较第二季度（11%）进一步扩大。第一季度的降幅仅为 4%，下滑态势已连续三个季度加深。</p><p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/im",rss
+"Wed, 23 Dec 2026 15:45:52 +0800",极客公园,自变量发布椰仔，兑现具身大模型的硬件红利,http://www.geekpark.net/news/375834,,,"<div><section><section style=""margin-top: 0; margin-bottom: 0; margin-left: 8px; margin-right: 8px;""><img alt=""图片预览失败，原文件仍会用于发布"" src=""https://imgslim.geekpark.net/uploads/image/file/bd/8d/bd8d50389fbb3ae5a0c021ec53f87a38.jpg"" style=""width: 100%; vertical-align: bottom; margin: 0;"" /></section><section><span><span>一家以通用具身大模型见长的公司，如何利用自己在模型上的优势，把机器人变成一款真正适合为人服务的产品。</span></span></section><section style=""margin: 48px 0; padding: 0; margin-left: 8px; margin-right: 8px;""><p style=""text-align: left; margin-left: 8px; margin-right: 8px; margin: 0;""><strong style=""font-weight: bold; line-height: 1.5; color: rgb(55, 84, 116); text-align: left;""><span>作者｜Li Yuan</span></strong></p><p style=""text-align: left; margin-left: 8px; margin-right: 8px; margin: 0;""><strong style=""font-weight: bold; line-height: 1.5; color: rgb(55, 84, 116); text-align: left;""><span>编辑｜郑玄</span></strong></p></section><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>去两年，具身智能行业有两场同时进行的竞赛。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>一场是让机器人的大脑越来越聪明，另一场是让机器人的身体越来越像人。从双足行走到五指灵巧手，人类身体的每一个细节，都有人在试图复刻。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>但这两件事之间，或许存在一种有趣的关系：</span><strong style=""color: rgb(0, 0, 0); letter-spacing: 0.5px; line-height: 1.75;""><span>当机器人的大脑足够聪明，我们还有多大必要复刻人类的身体？</span></strong></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>12 月 22 日，自变量发布新一代通用服务机器人「椰仔」。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>在正式发布之前，包括极客公园作者在内，不少人已经在线下见过这款机器人。圆圆的脑袋，像戴了一顶兜帽，身材小巧，甚至有点可爱。相比于自变量此前推出的量子 2 号，椰仔身上的机械感又淡了不少。</span></span></p><p style=""line-height: 1.75; margin: 0 0 24px 0; margin-left: 8px; margin-right: 8px;""><span><span>不过，单看硬件构型，椰仔似乎没有太多出人意料的地方。依然是轮式底盘、可升降的躯干和两条机械臂，标配一对夹爪，或者可选配三指灵巧手",rss
+"Wed, 23 Dec 2026 08:17:43 +0800",极客公园,苹果韩国官网承认应用商店存在违法行为；传京东 20 亿元支援追觅，半月前敲定；美国议员提议：禁止人工智能模型结婚｜极客早知道,http://www.geekpark.net/news/375797,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/61/e5/61e53cc3b51eeaadf0dbfefb4167fe21.png"" /></p>
+<h1>SpaceX 星舰第 16 次试飞实现「双捕获」，人类首次完整回收轨道级火箭</h1>
+<p>北京时间 12 月 23 日凌晨 3 时 45 分，SpaceX 星舰第二级飞船 Ship 43 成功被发射塔机械臂捕获。此次第 16 次试飞历时约 22.5 小时，第一级超级重型助推器已于发射后不久成功回收，实现人类历史上首次完整回收一枚轨道级火箭。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/01/81/0181d33f5919868f31fb88d57cbd9202.png"" /></p>
+<p>此次试飞还成功将 24 颗新一代星链 V3 卫星送入近地轨道，并首次实现 V3 版本超级重型助推器的回收。SpaceX CEO 马斯克在社交平台发文表示，飞船和助推器状态良好，未来均将再次执行飞行任务。</p>
+<p>此次突破是星舰迈向完全、快速重复使用的重要里程碑。目前，SpaceX 正在筹备星舰首次从佛罗里达州发射，预计于 2027 年 1 月下旬进行。明年还计划提高星舰发射频率、验证太空在轨推进剂加注技术，并交付首艘用于 NASA「阿耳忒弥斯」登月任务的测试飞船。（来源：IT 之家）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/21/62/2162ccb82779fa51e2a80fd9e2ef58cd.png"" /></p>
+<h1>Anthropic 更新 Claude 宪法，进一步明确七项行为红线</h1>
+<p>Anthropic 于 12 月 22 日更新 Claude 行为规范文件（又称「Claude 宪法」），进一步明确七项不可跨越的硬约束，涵盖禁止大规模伤害人类或剥夺人类自主权、非法夺取控制权、削弱 Anthropic 对模型的监督能力、参与恶意网络攻击、制造大规模杀伤性武器、攻击关键基础设施及生成儿童性虐待材料。</p>
+<p>Anthropic 表示，随着 Claude 能力提升及自主执行任务的范围扩大，有必要进一步明确其行为边界。上述约束并非此次全部新增，本次更新主要调整和明确相关措辞，同时补充与其他 AI 智能体协作的规范，要求 Claude 发现违规行为时向适当的人类负责人报告。</p>
+<p>Anthropic 强调，此次更新不会明显改变 Claude 的日常表现，但现有训练方法仍不完善，模型实际行为未必始终符合文件设定的目标，后续将通过训练和评估持续改进。（来源：快科技）</p>
+<p>&nbsp;</p>
+<h1>谷歌 Gemini 测试提高闲时使用额度，对应北京时间 4 时至 14 时</h1>
+<p>据 Gemini 客户端弹窗截图显示，谷歌正在测试限时提高用户使用额度的机制。用户可在太平洋时间中午 12 点至晚上 10 点，即北京时间凌晨 4 点至下午 2 点期间，享受更高的使用额度。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/6a/b1/6ab125d59f5b9eec2a1509f35d888617.png"" /></p>
+<p>目前，该功能仍处于灰度测试阶段，谷歌尚未公布具体的额度提升幅度、适用订阅套餐及正式开放时间。</p>
+<p>谷歌官方帮助页面此前曾说明，Gemini 应用的使用限额可能根据测试、实验、服务可用性及用户活动量等因素进行调整，但官方尚未公开确认此次闲时额度提升的具体安排。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>OpenAI 打通 ChatGPT 与微软 Office 跨端聊天记录</h1>
+<p>OpenAI 于 12 月 22 日在介绍金融服务版 ChatGPT 更新时宣布，正在升级面向微软 Word、Excel 和 PowerPoint 的 ChatGPT 加载项，使其能够共享聊天记录、技能、插件、账户记忆及智能提示词建议。用户可在移动端开启对话，随后在桌面端 Office 应用中继续，也支持反向同步。</p>
+<p style=""te",rss
+"Tue, 22 Dec 2026 17:58:02 +0800",极客公园,我们试了拓竹版「扫一扫」，比想象中好玩,http://www.geekpark.net/news/375789,,,"<section>
+<section>
+<section><strong>作者｜苏子华</strong><strong><br /></strong></section>
+<section><strong>编辑｜郑玄</strong></section>
+</section>
+</section>
+<p>电影《侏罗纪公园》里有一个著名的设定：科学家从琥珀里的蚊子身上提取恐龙 DNA，再通过技术手段让已经灭绝的恐龙重新出现。</p>
+<p>虽然是科幻，但它跟 3D 扫描和 3D 打印的组合特别像。比如，对于一块已经停产的汽车零件，或一件艺术家雕塑，可以先用 3D 扫描仪扫描成数字模型，相当于「提取 DNA」，再将数字模型用 3D 打印机重新制造出来。</p>
+<p>这也有点像物理世界里的「复制、粘贴」。被复制的不再是一段文字、一张图片，而是一个真实存在的物体。</p>
+<p>如果可以，谁不想拥有这套能力？</p>
+<p>这套流程里，用于「粘贴」的 3D 打印机大家都用过或听说过，但用来「复制」的 3D 扫描对于大多数人来说，实在有些陌生和遥远了。</p>
+<p>很多人是不知道有这类产品存在的。我特地去问了学艺术的朋友，知道 3D 扫描仪是啥吗？对方疑惑。我说，它能把你做的雕塑作品，变成 3D 模型，然后无限「复制、粘贴」打印出来。朋友听闻，瞬间来了兴致。</p>
+<p>有些时候，需求不是不存在，是解决方案远在我们的视野之外。</p>
+<p>有懂行的朋友告诉我，3D 扫描仪的应用场景其实比较广泛，只是一直不出名。比如，汽车厂做停产零件的逆向设计、模具检测、文物数字化、修补残缺的造像、牙科做隐形正畸的牙模都在用，全球一年是 50 亿美元上下的市场。</p>
+<p>之所以让人感觉如此遥远，一方面专业 3D 扫描仪价格动辄几十万；另一方面是硬件操作复杂，而且扫描之后还需要学习一系类的配套软件和术语。</p>
+<p>在过去，使用扫描仪的时候，光源怎么选、扫描距离怎么控制、不同表面如何处理、数据怎样对齐，扫描完成之后又该如何修补网格、去除噪点、封闭模型，每一步都要经验，这活儿基本只面向工程师。</p>
+<p>变化发生在这两年：专业经验正被软件和 AI 接管。就像 ChatGPT 已经可以自己操作很多门槛很高的专业软件了。这件事的意义是，当一个人不用专业训练，就能把实物变成可编辑的 3D 模型，那个人制造的能力会不会被抬高到一个新的层级？</p>
+<p>11 月末，擅长把工业级产品做出消费级体验的拓竹，发布了他们首款手持 3D 扫描仪 S1，号称能把这事儿变简单。</p>
+<p>我不知道这些公司如何定义「简单」。我对「简单」的定义是，普通人不需要学习，也能够玩起来；达不到的，都归类为「复杂」。</p>
+<p>我们第一时间体验了这款产品，究竟能否让我随意复制、改造身边的万物？接下来，说说这款产品和使用感受。</p>
+<section>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/aa/19/aa19338117cd774a2fa43f841dcdecd3.png"" /></p>
+<span><img />拓竹 S1 扫描仪，可以单手操作</span></section>
+<section></section>
+<section></section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section>
+<section></section>
+</section>
+</section>
+</section>
+</section>
+<h2><strong><span>复制一个「大卫」，还剩几步？</span></strong></h2>
+</section>
+</section>
+<p>在 3D 扫描这方面，我完全是个新手。拆箱之后，我随手找了一件「大卫」的石膏摆件，扫描「复制」了一下，整个过程比我想像中的要简单许多。</p>
+<p>说说扫描的过程。首先，初次使用时，要先对着一块产品自带的标定版，按照屏幕上的提示，上下移动扫描仪进行校准，没有难度。拓竹的 S1 提供无线和有线两种连接模式。因为手边没有无线网卡，我就选择了将扫描仪通过它自带的数据线，直接连接在电脑上。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/88/dd/88ddfef2587e8a2579caca18d6d88669.png"" /></p>
+<",rss
+"Tue, 22 Dec 2026 16:20:15 +0800",极客公园,余凯：2026 很糟心，但地平线没有「灰头土脸」,http://www.geekpark.net/news/375780,,,"<p>12 月 18 日的深圳前海，空气里带着一些暖意，但地平线创始人兼 CEO 余凯却先聊了聊「寒冬」。</p>
+<p>在 2026 地平线技术生态大会的开场，余凯非常坦诚：「实话实说，2026 年是一个挺糟心的一年。大家来到会场之前，心里可能在想，台上这个余凯是不是灰头土脸的？」</p>
+<p>这句话有些自嘲，但背后也是整个汽车产业链在 2026 年的煎熬。这一年，中国乘用车零售销量同比下滑了 22.4%；同时，存储芯片 DDR 的价格同比暴涨了 500%，再加上 11 月中旬开始的芯片保供，「黑天鹅」和「灰犀牛」一起冲了过来。</p>
+<p>但在周期下行、充满不确定的年份里，地平线交出了一份不错的成绩。距离 2026 年收官还有十几天，<strong>地平线交付车规级芯片方案超过 500 万颗，累计出货突破 1700 万套</strong>；加上旗下地瓜机器人也突破 1000 万台的累计出货量，整个生态在物理 AI 底座上的累计出货量越过了 2700 万大关。</p>
+<p>更关键的是，在中高端智驾芯片市场，2026 年 10 月地平线装机量达到 21.49 万颗，拿下了 26.3%的市场份额。</p>
+<p>在两个多小时的演讲里，余凯宣布了星空 6P 和「咖咖虾」量产上车、面向 L4 的征程 7P、HSD 下一代基座模型，以及 HoloWorld 开源框架等一连串动作。但比这些更值得关注的是，当外部环境充满不确定性，地平线靠什么穿越周期？</p>
+<h1>穿过「黑天鹅」的底牌</h1>
+<p>过去一个月，中国汽车半导体行业的神经一直紧绷着。11 月 19 日，美国商务部工业和安全局（BIS）的新规则登上《联邦公报》，当天生效。这本来是针对数据中心的限制政策，但最先受伤的反而是智能驾驶芯片。一时间，智驾芯片保供成为车企的首要任务。</p>
+<p>余凯在现场宣布，经过团队与上下游供应链及合规方认证，旗下的大算力舱驾一体芯片「星空 6P」完全不受影响，可以正常生产和发货。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/ec/dc/ecdc7e711b12f805f74be937749fbcda.png"" /></p>
+<p>舱驾一体概念提了很多年，但因为难度高所以量产难，星空 6P 是国内最早量产的国产芯片｜图片来源：地平线</p>
+<p>这也意味着，星空 6P 成了目前中国第三方芯片公司中，极少数能保证正常供货的大算力车载芯片。</p>
+<p>更有意思的细节出现在活动第二天，台积电（中国）有限公司总经理罗镇球也为地平线站台，承诺持续提供稳定可靠的车规级先进工艺与产能支持。在这个有些敏感的时间，这种「背书」本身就是一种实力。</p>
+<p>但对 2026 年的车企来说，光「能供货」还不够，还得「能省钱」。特别是过去一年 DDR 价格暴涨 500%，内存成本直接成了压在智驾方案商和车企头上的一座大山。</p>
+<p>地平线今年 4 月推出的星空 6P，喊出的口号是「One SoC for all」，一颗芯片既能做舱驾一体，也能拆开做纯智驾或纯智舱。通过更高带宽和共享内存的架构设计，它在舱驾一体方案中能直接砍掉 30%的 DDR 用量，单车成本直降约 500 美元；即便只当纯智驾芯片用，对比征程 6P 也能省下 25%的 DDR 用量，单车省出约 200 美元。</p>
+<p>在单车利润被极致压缩的 2026 年，单车省下 500 美元，这比任何宣传都来得性感。据了解，奇瑞风云 T9L 成了星空 6P 的首发量产车型，紧随其后的名单里，还有两款豪华品牌的旗舰车型。</p>
+<p>面对当下的不确定，余凯表示，地平线三四年前在顺境期时，就已经在提前布局供应链韧性。</p>
+<p>一方面，地平线铺开了全球最全的车载智驾芯片矩阵，从入门、中阶到旗舰以及舱驾一体，产品之间可以形成高度互补与灵活切换；另一方面，余凯提出了一套「比开放更开放」的 AA 商业模式&mdash;&mdash;即模仿移动时代的 ARM 加 Android。</p>
+<p>地平线不仅自己卖芯片，还把芯片 IP 开放授权给年销数百万辆的大型车企自研，同时也授权给海内外第三方芯片厂。这让地平线能够最大限度地摊薄研发成本，把生态盘子做大，更好地应对供应链的风浪。</p>
+<h1>向「算力注水」开炮</h1>
+<p>在这次演讲中，让人有些意外的是，余凯继续下场「打假」。</p>
+<p>今年 10 月底，余凯在微博发文回应网友关于地平线能否推出数千 TOPS 算力芯片的提问，表示智驾芯片在「PPT 算力」上已「卷到无底线」。</p>
+<p>",rss
