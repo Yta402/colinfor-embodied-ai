@@ -8634,3 +8634,21 @@
 <p>在这次演讲中，让人有些意外的是，余凯继续下场「打假」。</p>
 <p>今年 10 月底，余凯在微博发文回应网友关于地平线能否推出数千 TOPS 算力芯片的提问，表示智驾芯片在「PPT 算力」上已「卷到无底线」。</p>
 <p>",rss
+"Thu, 31 Dec 2026 19:18:24 GMT",InfoQ 机器人,Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题,https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article,,,"<div align=""right""><a href=""https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&amp;utm_medium=article"">点击查看原文></a></div>",rss
+"Thu, 31 Dec 2026 03:41:23 +0000",量子位,200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了,https://www.qbitai.com/2026/12/520277.html,,,,rss
+"Fri, 01 Jan 2027 08:44:12 +0800",极客公园,SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁,http://www.geekpark.net/news/376244,,,"<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/17/54/17545bb95df6a0f3a62276f2cc66242a.png"" /></p>
+<h1>SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成</h1>
+<p>SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。</p>
+<p>已订阅 Ultra 的用户可直接使用。其他用户可访问 Grok 测试版页面，点击「Request beta」，并用 Grok 账号登录提交申请。在 iPhone 上订阅 Ultra 的用户，通过网页注册可以每月节省近 60 美元。Grok.com 上 Ultra 的月费为 200 美元，而苹果美国 App Store 中，Grok Build（面向 iPhone 和 iPad）里的 X Ultra 月度订阅标价为 259.99 美元。</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/0d/c7/0dc738380fdf447444d0e9a97685c814.png"" /></p>
+<p>Grok 5 主要面向编码和工程场景，擅长应对工程、数学和科学领域的难题，涵盖芯片设计、车辆仿真以及开放性研究问题。SpaceX 的一项测试采用了其工程师在设计可重复使用火箭制导系统时遇到的真实问题。SpaceX 表示，Grok 5 在 SpaceX 和特斯拉的真实工程基准测试中超过其他所有前沿模型，并称这使 SpaceX 跻身顶尖「超级智能」公司的前三位。</p>
+<p>在 Artificial Analysis 智能指数上，SpaceX 给出的 Grok 5 得分为 60，上一代 Grok 4.7 为 34。这一成绩比 Google 的 Gemini 4 Neon 高 1 分，比 OpenAI 的 GPT-6.3 Astra 低 1 分，Anthropic 的 Claude Opus 5.6 得分为 65。（来源：cnBeta）</p>
+<p style=""text-align: center;""><img src=""https://imgslim.geekpark.net/uploads/image/file/4f/b2/4fb26249cc687e6b1e3fce1cf781ea7c.png"" /></p>
+<h1>特斯拉北美推送 FSD v15.2.1 更新，重点优化车速与泊车体验</h1>
+<p>12 月 31 日消息，据 Tesla North 当地时间 2026 年 12 月 30 日报道，特斯拉北美已开始推送 FSD（Supervised，监督版）v15.2.1 更新，此次升级对应软件版本号 2026.44.25.16，主要解决此前车主反映的车辆行驶过慢和泊车不顺畅的问题。</p>
+<p>博主索耶・梅里特（Sawyer Merritt）于北美当地时间 12 月 30 日（周三）下午在 X 平台发文称：「特斯拉 FSD V15.2.1 现已开始推送，我的 Model Y 正在下载中。该版本带来了车速与泊车方面的改进。」其配图截图显示，该更新的软件版本号为 2026.44.25.16。</p>
+<p>就在当地时间本周一晚间，特斯拉自动驾驶负责人段鹏飞（Phil Duan）曾提前透露 v15.2.1 模型已经定稿，并承诺将在新年前推送，重点带来「车速（尤其是 YL 车型）与泊车方面的进一步改进」。随着 12 月 30 日正式启动推送，特斯拉也赶在跨年前一天兑现了这一承诺。（来源：IT 之家）</p>
+<p>&nbsp;</p>
+<h1>腾讯发布新年全员信：所有核心业务站上 AI 前线，开启新一轮创业</h1>
+<p>12 月 31 日，腾讯总办发布全员邮件，回顾了 2026 年业务并展望 2027 年 AI 战略。面向未来，腾讯提出三大方向：一是坚定发展 AI 新业务，从连接的普惠走向智能的普惠；二是让所有核心业务站在 AI 革命最前线，开启新一轮创业；三是以联合作战凝聚整体优势，让核心业务与 AI 新业务彼此赋能，推动整个腾讯在 AI 时代获得新生。信中还提出，管理团队要率先改变，打破组织壁垒，减少不必要的层级和流程，让技术、知识、人才和资源充分流动，让一线的好想法更快获得支持，让优秀的人跨越组织边界，共同解决最有价值的问题。（来源：",rss
+"Thu, 31 Dec 2026 19:57:09 +0800",极客公园,当辅助驾驶越来越普及，我们该如何衡量它的进步？,http://www.geekpark.net/news/376242,,,<p>一脚紧急刹车，或许能让人记住一项技术。但一次提前减速，让一切平安如常，又该如何衡量它的价值？ 2026 年，当辅助驾驶逐渐成为新车的基础配置，衡量技术进步的标准也在发生变化。 从世界模型的演进，到主动安全能力的升级，再到数百万辆汽车的真实道路表现，极客公园梳理了华为乾崑智驾 ADS 这一年的技术进展，试图理解，那些发生在技术研发端的「大事」，如何让更多人的日常出行，平安顺利，无事发生。 </p>,rss

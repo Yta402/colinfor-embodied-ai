@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
-  "collected": 62,
-  "deduped": 60,
+  "date": "2027-01-01",
+  "collected": 65,
+  "deduped": 63,
   "tagged": 0,
   "report": {
     "sources": [
@@ -19,11 +19,11 @@
       },
       {
         "name": "量子位",
-        "count": 3
+        "count": 4
       },
       {
         "name": "极客公园",
-        "count": 22
+        "count": 24
       },
       {
         "name": "TechCrunch AI",
